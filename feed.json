@@ -1,53 +1,88 @@
 {
-  "updated": "2026-12-18T03:51:21.816Z",
+  "updated": "2026-12-18T11:57:05.651Z",
   "news": [
     {
-      "title": "İngiltere Başbakanı'nın Lordlar Kamarası'nı lağvetme planı ne anlama geliyor?",
-      "summary": "İngiltere Başbakanı Andy Burnham, \"Britanya'yı yeniden ayağa kaldıracağını\" savunduğu kapsamlı 10 yıllık planının bir parçası olarak Lordlar Kamarası'nı kaldırıp yerine ulusları ve bölgeleri temsil eden bir senato kurma sözü verdi.",
-      "source": "BBC Türkçe",
-      "lang": "tr",
-      "link": "https://www.bbc.com/turkce/articles/c64gnnrwnyxzo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Thu, 17 Dec 2026 20:39:17 GMT"
-    },
-    {
-      "title": "ABD Kongresi Trump'ın vetosunu geçersiz kıldı, Epstein belgelerinin yayınlanması yasalaştı",
+      "title": "Epstein belgelerinin yayımlanması yasalaştı, Trump 'Saklayacak bir şeyim yok' dedi",
       "summary": "ABD Kongresi'nin iki kanadı Temsilciler Meclisi ve Senato, ABD Başkanı Donald Trump'ın cinsel suçlardan hüküm giyen ve cezaevinde ölen Jeffrey Epstein ile ilgili belgelerin kamuoyuna açıklanmasını sağlayacak yasa tasarısıyla ilgili verdiği ",
       "source": "BBC Türkçe",
       "lang": "tr",
       "link": "https://www.bbc.com/turkce/articles/cm3wgg13x1vwo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Thu, 17 Dec 2026 19:30:44 GMT"
+      "publishedAt": "Fri, 18 Dec 2026 07:20:22 GMT"
     },
     {
-      "title": "Sivas'ta Nazlı Can Eroğlu'nun öldürülmesiyle ilgili neler biliniyor?",
-      "summary": "Yıldızeli Cumhuriyet Savcısı Yunus Kağan Eroğlu'nun evli olduğu asistan doktor Nazlı Can Eroğlu'nu öldürüp intihar etmiş olabileceği ihtimali üzerinde duruluyor.",
+      "title": "Gazze'de görev yapacak polislerin eğitimi için Barış Kurulu ve Mısır arasında anlaşma imzalandı",
+      "summary": "Mısır, ABD Başkanı Donald Trump'ın kurduğu Barış Kurulu ve ABD destekli Filistin yönetimiyle imzalanan anlaşma kapsamında Gazze'de görev yapacak yeni sivil polis gücünü eğitecek.",
       "source": "BBC Türkçe",
       "lang": "tr",
-      "link": "https://www.bbc.com/turkce/articles/cm9300kekq8po?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Thu, 17 Dec 2026 17:09:54 GMT"
+      "link": "https://www.bbc.com/turkce/articles/cx7v224qydd7o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Fri, 18 Dec 2026 07:37:08 GMT"
     },
     {
-      "title": "BM'den beş ülkeye iklim değişikliğinin yıkıcı etkilerini telafi etmek için mali destek",
-      "summary": "İklim değişikliğine bağlı kayıp ve zararların etkilerini hafifletmek amacıyla mali destek almaya hak kazanan ilk beş ülkeye onay çıktı.",
+      "title": "Futbolda bahis soruşturması: TFF yöneticisi Tahir Ediz Kıray gözaltına alındı",
+      "summary": "Türkiye Futbol Federasyonu (TFF) A Milli Takım'dan sorumlu yönetim kurulu üyesi Tahir Ediz Kıray, yasadışı bahis soruşturması kapsamında 18 Aralık Cuma günü İstanbul'da gözaltına alındı.",
       "source": "BBC Türkçe",
       "lang": "tr",
-      "link": "https://www.bbc.com/turkce/articles/cmkgkkr0gl7xo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Fri, 18 Dec 2026 00:55:20 GMT"
+      "link": "https://www.bbc.com/turkce/articles/cjg4669qw3rqo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Fri, 18 Dec 2026 08:20:34 GMT"
     },
     {
-      "title": "Tarih öncesindeki dev eklembacaklılar ne kadar büyüktü?",
-      "summary": "İlk dinozorun ortaya çıkmasından milyonlarca yıl önce, Dünya'ya kutup ayıları kadar büyük dev eklembacaklılar hükmediyordu. Peki bu canlılar neye benziyordu?",
+      "title": "Sosyal medya moderatörünün yaşadığı trajedi ve ailenin adalet mücadelesi",
+      "summary": "Inés Mendoza'nın ailesi, genç kadının içerik moderatörü olarak yaptığı iş nedeniyle yaşadığı travma sonucu hayatını kaybettiğini söyledi.",
       "source": "BBC Türkçe",
       "lang": "tr",
-      "link": "https://www.bbc.com/turkce/articles/c3pw44jnxknvo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Fri, 18 Dec 2026 00:51:32 GMT"
+      "link": "https://www.bbc.com/turkce/articles/crjeqqq9wv90o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Fri, 18 Dec 2026 11:10:32 GMT"
     },
     {
-      "title": "AB neden Opet'i Rusya yaptırımları listesine aldı?",
-      "summary": "Avrupa Birliği'nin Rusya'nın Ukrayna'yı topyekun işgalinin ardından açıkladığı 22. yaptırım paketinde iki Türk şirket de yer alıyor. Listeye alınan şirketlerden ilki akaryakıt dağıtım şirketi Opet ve depolama terminali işletmecisi Turkis En",
+      "title": "Nezle, grip ve Covid'i nasıl ayırt edebiliriz?",
+      "summary": "Soğuk algınlığı, grip ve Covid’in belirtileri çoğu zaman birbirine karışıyor ama ayırt edici işaretler var.",
       "source": "BBC Türkçe",
       "lang": "tr",
-      "link": "https://www.bbc.com/turkce/articles/c9vg22m402dlo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Thu, 17 Dec 2026 19:56:52 GMT"
+      "link": "https://www.bbc.com/turkce/articles/cgq4jeepvwqo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Fri, 18 Dec 2026 10:40:00 GMT"
+    },
+    {
+      "title": "'Siber güvenlikte kaos dönemi başladı': Bir yapay zeka aracı siber saldırıları nasıl hızlandırıyor?",
+      "summary": "Hacker saldırılarındaki benzeri görülmemiş küresel artışta hiçbir sektör güvende görünmüyor. Büyük markalar, seyahat ve ulaşım şirketleri, finans ve sağlık kuruluşları, hatta siber güvenlik şirketleri de saldırıların hedefi oldu. Bu saldırı",
+      "source": "BBC Türkçe",
+      "lang": "tr",
+      "link": "https://www.bbc.com/turkce/articles/cw4gnnr8r5rvo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Fri, 18 Dec 2026 07:46:41 GMT"
+    },
+    {
+      "title": "Ünlülerin güzellik uzmanı Özlem Posbaşoğlu gözaltına alındı",
+      "summary": "Ünlülerin güzellik uzmanı olarak bilinen Özlem Posbaşoğlu, kara para ve örgüt kurma suçlamasıyla gözaltına alındı. Posbaşoğlu’nun sahibi olduğu güzellik şirketlerine ve mal varlıklarına el konuldu.",
+      "source": "NTV",
+      "lang": "tr",
+      "publishedAt": "2026-12-18T14:16:45+03:00"
+    },
+    {
+      "title": "Kayak merkezlerinde kar kalınlığı ne kadar oldu? Listede 26 şehir var",
+      "summary": "Türkiye'nin kayak merkezleri ziyaretçilerini ağırlamaya başlarken kar kalınlık ölçümleri de yapıldı. Zirvede Erzurum'un yer aldığı listenin son sırasına İzmir yerleşti.",
+      "source": "NTV",
+      "lang": "tr",
+      "publishedAt": "2026-12-18T12:08:36+03:00"
+    },
+    {
+      "title": "Son dakika Kahramanmaraş'ta deprem mi oldu? Az önce deprem Kahramanmaraş'ta nerede oldu? Kahramanmaraş deprem Kandilli ve AFAD son depremler listesi 18 Aralık 2026",
+      "summary": "Son dakika Kahramanmaraş deprem haberleri.. Kahramanmaraş'ta deprem mi oldu? Az önce deprem Kahramanmaraş'ta nerede oldu? Kahramanmaraş Kandilli ve AFAD son depremler.. 18 Aralık 2026 Kahramanmaraş deprem son dakika haberleri haberin detayı",
+      "source": "NTV",
+      "lang": "tr",
+      "publishedAt": "2026-12-18T11:30:00+03:00"
+    },
+    {
+      "title": "EFT ücretleri yeniden belirlendi",
+      "summary": "Yeni tarifeyle mobil, internet ve düzenli ödemelerde 10 bin 100 TL altındaki EFT/FAST işlemleri 9,64 TL, üst dilim ise 241,29 TL olarak uygulanacak.",
+      "source": "NTV",
+      "lang": "tr",
+      "publishedAt": "2026-12-18T10:07:39+03:00"
+    },
+    {
+      "title": "Kış ortasında bahar havası. Sıcaklık 20 dereceye çıkacak",
+      "summary": "Yurt genelinde yalancı bahar etkisini göstermeye başlıyor. Bugünden itibaren hava sıcaklığı yükselişe geçerek 20 dereceye kadar çıkacak.",
+      "source": "NTV",
+      "lang": "tr",
+      "publishedAt": "2026-12-18T09:09:02+03:00"
     },
     {
       "title": "Gece yarısı rehine krizi",
@@ -57,231 +92,195 @@
       "publishedAt": "2026-12-18T04:17:57+03:00"
     },
     {
-      "title": "İki genç yol kenarında ölü bulundu",
-      "summary": "Adana'da yol kenarında cansız bedenleri bulunan 19 yaşındaki iki gencin ölüm nedeni otopsi sonucunda belirlenecek.",
-      "source": "NTV",
-      "lang": "tr",
-      "publishedAt": "2026-12-18T02:50:08+03:00"
-    },
-    {
-      "title": "Sunucu Okan Karacan gözaltına alındı",
-      "summary": "Hakkında 'Tehdit' suçundan arama kararı bulunan sunucu Okan Karacan gözaltına alındı.",
-      "source": "NTV",
-      "lang": "tr",
-      "publishedAt": "2026-12-18T00:09:54+03:00"
-    },
-    {
-      "title": "Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler 18 Aralık 2026",
-      "summary": "Son depremler...Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler.. 18 Aralık 2026 deprem son dakika haberleri haberin detayında...Artçı deprem mi oldu? Son deprem büyüklüğü ne kadar?",
-      "source": "NTV",
-      "lang": "tr",
-      "publishedAt": "2026-12-18T06:30:00+03:00"
-    },
-    {
-      "title": "Süper Loto çekiliş sonuçları belli oldu: 17 Aralık 2026 MPİ Süper Loto kazandıran numaraları sorgulama ekranı",
-      "summary": "Süper Loto sonuçları için beklenen an geldi. Milyonlarca liralık büyük ikramiyenin sahibini bulup bulmadığı merak ediliyor. Süper Loto oyununda 6 bilen büyük ikramiyeyi almaya hak kazanırken; 5, 4, 3 ve 2 bilenler de farklı oranlarda ikrami",
-      "source": "NTV",
-      "lang": "tr",
-      "publishedAt": "2026-12-17T22:26:38+03:00"
-    },
-    {
-      "title": "Bakan Tekin: 10 bin öğretmen şubat ayında görevine başlıyor",
-      "summary": "Milli Eğitim Bakanı Yusuf Tekin, 10 bin öğretmenin atamasının illerdeki ihtiyaca göre yapılacağını açıkladı.",
-      "source": "NTV",
-      "lang": "tr",
-      "publishedAt": "2026-12-17T19:53:53+03:00"
-    },
-    {
-      "title": "Gece yarısı rehine krizi",
-      "summary": "Eskişehir’de eşini bıçakla rehin alan 40 yaşındaki şüpheli, polis ekipleriyle yaşanan arbede sonucu gözaltına alındı. Olay sırasında bacağı kırılan bir polis memuru hastaneye kaldırılarak tedavi altına alındı.",
+      "title": "Bekleyiş yerini gözyaşına bıraktı",
+      "summary": "Zonguldak’ta kayıp ihbarı üzerine her yerde aranan 45 yaşındaki Murat Çebi’nin, suya gömülen otomobilinin bulunduğu bölgede cansız bedenine ulaşıldı. Endişeli bekleyişin ardından acı haberi alan yakınları gözyaşlarına hakim olamadı",
       "source": "Habertürk",
       "lang": "tr",
-      "link": "https://www.haberturk.com/gundem/eskisehirde-gece-yarisi-rehine-krizi-3935878",
-      "publishedAt": "Fri, 18 Dec 2026 00:35:52 GMT"
+      "link": "https://www.haberturk.com/gundem/son-dakika-haberi-bekleyis-yerini-gozyasina-birakti-zonguldak-haberleri-3936020",
+      "publishedAt": "Fri, 18 Dec 2026 11:51:33 GMT"
     },
     {
-      "title": "Küba'dan ABD'nin tehditlerine yanıt",
-      "summary": "Küba, ABD'nin adaya yönelik saldırı tehditlerini reddederek olası bir askeri operasyona \"tüm gücüyle karşılık vereceğini\" yineledi",
+      "title": "Türkiye kıyılarında ilk kez görüldü",
+      "summary": "Tropik sularda yaşayan sarı yüzgeçli lagos balığı, Türkiye kıyılarında ilk kez Antalya'nın Alanya ilçesinde tespit edildi",
       "source": "Habertürk",
       "lang": "tr",
-      "link": "https://www.haberturk.com/dunya/kuba-dan-abd-nin-tehditlerine-yanit-3935877",
-      "publishedAt": "Thu, 17 Dec 2026 23:54:00 GMT"
+      "link": "https://www.haberturk.com/yasam/sari-yuzgecli-lagos-baligi-turkiye-kiyilarinda-ilk-kez-goruldu-3936018",
+      "publishedAt": "Fri, 18 Dec 2026 11:48:31 GMT"
     },
     {
-      "title": "\"Oyuncuların öz güveni sayesinde kazandık\"",
-      "summary": "UEFA Konferans Ligi'nin 6. ve son haftasında Trabzonspor'u 2-1 yenen Sırbistan'ın Kızılyıldız takımının teknik direktörü Albert Riera, oyuncularının öz güveni sayesinde kazandıklarını söyledi.",
+      "title": "4'üncü kez baba oldu",
+      "summary": "Dünyanın en zengin çiftlerinden biri olan Meta CEO'su Mark Zuckerberg ve eşi Priscilla Chan, 4'üncü çocuklarına kavuşmanın sevincini yaşıyor. Çift, doğum sonrası dünyaya gelen bebeklerinin adını ve ilk fotoğraflarını Instagram'dan paylaştı",
       "source": "Habertürk",
       "lang": "tr",
-      "link": "https://www.haberturk.com/spor/albert-riera-oyuncularimizin-oz-guveni-sayesinde-kazandik-3935876",
-      "publishedAt": "Thu, 17 Dec 2026 23:35:25 GMT"
+      "link": "https://www.haberturk.com/magazin/foto/mark-zuckerberg-4-uncu-kez-baba-oldu-3935984",
+      "publishedAt": "Fri, 18 Dec 2026 11:45:20 GMT"
     },
     {
-      "title": "Pep Guardiola'dan Gazze'ye destek!",
-      "summary": "Manchester City'nin teknik direktörü Pep Guardiola, Gazze halkına destek çağrısında bulundu.",
+      "title": "Günün karikatürü",
       "source": "Habertürk",
       "lang": "tr",
-      "link": "https://www.haberturk.com/ispanyol-teknik-direktor-pep-guardiola-dan-gazze-ye-destek-3798181-spor",
-      "publishedAt": "Thu, 17 Dec 2026 23:14:47 GMT"
+      "link": "https://www.haberturk.com/can-baytak-karikaturleri-aralik-2026-3931539",
+      "publishedAt": "Fri, 18 Dec 2026 11:41:59 GMT"
     },
     {
-      "title": "Amca ile yeğeninin kavgası cinayetle bitti!",
-      "summary": "Şanlıurfa'da, 35 yaşındaki Mesut Kurt, düğünde karşılaştığı yeğeni 26 yaşındaki İbrahim Halil Kurt'tan alacağını istedi. Amca yeğen arasında çıkan tartışmada silahını çeken Mesut Kurt, yeğenini öldürüp olay yerinden kaçtı",
+      "title": "BoJ'dan temkinli sıkılaşma beklentisi",
+      "summary": "Japonya Merkez Bankasının (BoJ), faiz artırım sürecinde ABD Merkez Bankası (Fed) ile uyumlu hareket ederek parasal sıkılaşmayı kademeli ve temkinli adımlarla sürdürmesi bekleniyor",
       "source": "Habertürk",
       "lang": "tr",
-      "link": "https://www.haberturk.com/urfa-haberler-amca-ile-yegeninin-kavgasi-cinayetle-bitti-son-dakika-haberleri-3798180",
-      "publishedAt": "Thu, 17 Dec 2026 23:06:36 GMT"
+      "link": "https://www.haberturk.com/ekonomi/boj-un-fed-in-izinde-temkinli-adimlar-atmasi-bekleniyor-3936016",
+      "publishedAt": "Fri, 18 Dec 2026 11:36:42 GMT"
     },
     {
-      "title": "Sektör liderleri Sürdürülebilir Tarım ve Gıda Zirvesi’nde buluşuyor",
-      "summary": "12 Haziran 2025 tarihinde gerçekleşecek Bloomberg HT Sürdürülebilir Tarım ve Gıda Zirvesi’ne, T.C. Tarım ve Orman Bakanı İbrahim Yumaklı’nın yanı sıra sektörlerinin uzman ve lider isimleri katılacak. Gıda güvencesi ve kalite, sürdürülebilir",
+      "title": "Abana-İnebolu sahil yolu ulaşıma kapandı",
+      "summary": "Kastamonu'nun sahil ilçelerini birbirine Abana-İnebolu kara yolu, heyelan nedeniyle ulaşıma kapandı",
       "source": "Habertürk",
       "lang": "tr",
-      "link": "https://www.haberturk.com/sektor-liderleri-surdurulebilir-tarim-ve-gida-zirvesinde-bulusuyor-3798179-ekonomi",
-      "publishedAt": "Thu, 17 Dec 2026 23:02:39 GMT"
+      "link": "https://www.haberturk.com/gundem/kastamonu-da-abana-inebolu-sahil-yolu-ulasima-kapandi-3936015",
+      "publishedAt": "Fri, 18 Dec 2026 11:35:46 GMT"
     },
     {
-      "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+      "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
       "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
       "source": "BBC World",
       "lang": "en",
       "link": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Thu, 17 Dec 2026 23:57:19 GMT"
+      "publishedAt": "Fri, 18 Dec 2026 10:44:25 GMT"
     },
     {
-      "title": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
-      "summary": "The new civilian force would help govern Gaza under a plan for the transfer of rule from Hamas.",
+      "title": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
+      "summary": "The royal commission was set up after two gunmen killed 15 people at a Jewish festival last December.",
       "source": "BBC World",
       "lang": "en",
-      "link": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Fri, 18 Dec 2026 02:02:10 GMT"
+      "link": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Fri, 18 Dec 2026 08:22:27 GMT"
     },
     {
-      "title": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
-      "summary": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
+      "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+      "summary": "Train services were temporarily suspended following the strikes but the extent of the damage is unclear.",
       "source": "BBC World",
       "lang": "en",
-      "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Thu, 17 Dec 2026 23:22:33 GMT"
+      "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Fri, 18 Dec 2026 10:55:10 GMT"
     },
     {
-      "title": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
+      "title": "Luigi Mangione faces up to life in prison at Friday sentencing",
+      "summary": "The sentencing will close one chapter of a legal saga that has dominated US headlines for two years.",
+      "source": "BBC World",
+      "lang": "en",
+      "link": "https://www.bbc.co.uk/news/articles/cm3eglnlvn8po?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Fri, 18 Dec 2026 03:13:59 GMT"
+    },
+    {
+      "title": "We have never seen this many cyber-attacks. This is why they're happening",
       "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
       "source": "BBC World",
       "lang": "en",
       "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Fri, 18 Dec 2026 00:32:48 GMT"
+      "publishedAt": "Fri, 18 Dec 2026 11:56:13 GMT"
     },
     {
-      "title": "Five countries first to receive cash from UN loss and damage climate fund",
-      "summary": "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund.",
+      "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
+      "summary": "Lawyers for the disgraced former Theranos CEO have alleged evidence \"central to Holmes' defence\" was \"suppressed\" by prosecutors.",
       "source": "BBC World",
       "lang": "en",
-      "link": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Thu, 17 Dec 2026 16:38:34 GMT"
+      "link": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Fri, 18 Dec 2026 07:48:21 GMT"
     },
     {
-      "title": "Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry",
-      "summary": "It comes as Vox continues talks on forming a potential coalition government as a junior partner.",
-      "source": "BBC World",
-      "lang": "en",
-      "link": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Thu, 17 Dec 2026 22:13:02 GMT"
-    },
-    {
-      "title": "Zimbabwe’s diamond crisis leaves workers unpaid and families struggling",
-      "summary": "Unpaid wages and job losses expose the human cost of Zimbabwe's diamond crisis.",
+      "title": "From Trump to Reagan, Nixon to Roosevelt: a history of US veto overrides",
+      "summary": "US presidential vetoes have been overridden only 112 times, often amid dramatic political clashes in Congress.",
       "source": "Al Jazeera",
       "lang": "en",
-      "link": "https://www.aljazeera.com/news/2026/12/18/zimbabwes-diamond-crisis-leaves-workers-unpaid-and-families-struggling?traffic_source=rss",
-      "publishedAt": "Fri, 18 Dec 2026 03:11:46 +0000"
+      "link": "https://www.aljazeera.com/news/2026/12/18/from-trump-to-reagan-nixon-to-roosevelt-a-history-of-us-veto-overrides?traffic_source=rss",
+      "publishedAt": "Fri, 18 Dec 2026 11:35:05 +0000"
     },
     {
-      "title": "How do New York’s juvenile justice laws apply to the case of Jacky Liang?",
-      "summary": "Here is what to know about New York's juvenile justice laws and how they shape the cases of the three suspects.",
+      "title": "Iraqi PM to visit former Kataib Hezbollah stronghold Jurf al-Sakhar",
+      "summary": "Prime Minister Ali al-Zaidi has been cracking down on Kataib Hezbollah in a bid to assert Iraqi government control.",
       "source": "Al Jazeera",
       "lang": "en",
-      "link": "https://www.aljazeera.com/news/2026/12/18/how-do-new-yorks-juvenile-justice-laws-apply-to-the-case-of-jacky-liang?traffic_source=rss",
-      "publishedAt": "Fri, 18 Dec 2026 02:37:58 +0000"
+      "link": "https://www.aljazeera.com/news/2026/12/18/iraqi-pm-to-visit-former-kataib-hezbollah-stronghold-jurf-al-sakhar?traffic_source=rss",
+      "publishedAt": "Fri, 18 Dec 2026 11:31:50 +0000"
     },
     {
-      "title": "Rescue teams search for survivors after deadly landslide in Peru",
-      "summary": "Emergency crews and volunteers are digging through the rubble after a landslide of mud and rocks.",
+      "title": "Photos: Qatar marks National Day with patriotic pride and public events",
+      "summary": "Thousands flock to Doha's Corniche for a vibrant parade and a day of festivities to mark Qatar’s unification.",
       "source": "Al Jazeera",
       "lang": "en",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/rescue-teams-search-for-survivors-after-deadly-landslide-in-peru?traffic_source=rss",
-      "publishedAt": "Fri, 18 Dec 2026 02:33:21 +0000"
+      "link": "https://www.aljazeera.com/gallery/2026/12/18/photos-qatar-marks-national-day-with-patriotic-pride-and-public-events?traffic_source=rss",
+      "publishedAt": "Fri, 18 Dec 2026 11:19:03 +0000"
     },
     {
-      "title": "Argentinian court eases house arrest conditions for ex-President Kirchner",
-      "summary": "The ruling removes her ankle monitor and lifts visitor restrictions but keeps her six-year corruption sentence intact.",
+      "title": "1-month-old baby dies from extreme cold in Gaza",
+      "summary": "33-day-old Rajaa Abu Hatab has died from extreme cold in Gaza after six days in intensive care.",
       "source": "Al Jazeera",
       "lang": "en",
-      "link": "https://www.aljazeera.com/news/2026/12/18/argentinian-court-eases-house-arrest-conditions-for-ex-president-kirchner?traffic_source=rss",
-      "publishedAt": "Fri, 18 Dec 2026 02:01:52 +0000"
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/1-month-old-baby-dies-from-extreme-cold-in-gaza?traffic_source=rss",
+      "publishedAt": "Fri, 18 Dec 2026 11:14:11 +0000"
     },
     {
-      "title": "Canada suggests Iran link to Toronto shootings, offers few details",
-      "summary": "Spy chief says attacks bear ‘hallmarks of Iranian tradecraft’ but stops short of directly blaming Tehran.",
+      "title": "Iraqi forces take control of former Kataib Hezbollah stronghold",
+      "summary": "Iraqi forces take control of former Kataib Hezbollah stronghold",
       "source": "Al Jazeera",
       "lang": "en",
-      "link": "https://www.aljazeera.com/news/2026/12/18/canada-suggests-iran-link-to-toronto-shootings-offers-few-details?traffic_source=rss",
-      "publishedAt": "Fri, 18 Dec 2026 01:28:51 +0000"
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/iraqi-forces-take-control-of-former-kataib-hezbollah-stronghold?traffic_source=rss",
+      "publishedAt": "Fri, 18 Dec 2026 10:56:28 +0000"
     },
     {
-      "title": "Venezuela’s Maduro seeks dismissal of US charges, citing sovereign immunity",
-      "summary": "The judge has yet to rule on immunity claims by Maduro and his wife, who face drug trafficking and torture charges.",
+      "title": "How long can US hold out in Hormuz as Iran pushes back against blockade?",
+      "summary": "A surge in tanker strikes and a US aircraft carrier kept at sea raise questions over how long the US can last.",
       "source": "Al Jazeera",
       "lang": "en",
-      "link": "https://www.aljazeera.com/news/2026/12/18/venezuelas-maduro-seeks-dismissal-of-us-charges-citing-sovereign-immunity?traffic_source=rss",
-      "publishedAt": "Fri, 18 Dec 2026 01:20:38 +0000"
+      "link": "https://www.aljazeera.com/news/2026/12/18/how-long-can-us-hold-out-in-hormuz-as-iran-pushes-back-against-blockade?traffic_source=rss",
+      "publishedAt": "Fri, 18 Dec 2026 10:35:35 +0000"
     },
     {
-      "title": "The EU fines TikTok $2 billion over its 'addictive' design",
-      "summary": "European Union digital regulators hit TikTok with a record fine of 1.9 billion euros ($2 billion) and demanded changes such as removing infinite scroll and autoplay.",
+      "title": "Secretary-General António Guterres bids farewell to the U.N. 'deeply troubled'",
+      "summary": "António Guterres says he's \"deeply troubled by the state of our world,\" but keeps an \"abiding faith in the power of multilateralism,\" as he prepares to leave the job of U.N. chief at the end of the month.",
       "source": "NPR",
       "lang": "en",
-      "link": "https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok",
-      "publishedAt": "Thu, 17 Dec 2026 17:09:22 -0500"
+      "link": "https://www.npr.org/2026/12/18/nx-s1-6081624/un-secretary-general-antonio-guterres",
+      "publishedAt": "Fri, 18 Dec 2026 06:00:00 -0500"
     },
     {
-      "title": "Congress overwhelmingly overrides Trump veto and passes second Epstein bill into law",
-      "summary": "After the president's late night veto on Wednesday, lawmakers vowed to override his decision. They easily reached a two-thirds majority in both chambers.",
+      "title": "Lobster salads, famous Justins and a bucket — it's 2026's last news quiz!",
+      "summary": "Plus: How well do you know the Ten Commandments?",
       "source": "NPR",
       "lang": "en",
-      "link": "https://www.npr.org/2026/12/17/nx-s1-6083878/donald-trump-jeffrey-epstein-transparency",
-      "publishedAt": "Thu, 17 Dec 2026 14:04:18 -0500"
+      "link": "https://www.npr.org/2026/12/18/g-s1-159716/news-quiz-hilton-talarico-timberlake-uncrustables-bucket",
+      "publishedAt": "Fri, 18 Dec 2026 05:00:00 -0500"
     },
     {
-      "title": "In combative Senate Banking Committee hearing, Lutnick defends his approach to Nvidia",
-      "summary": "Commerce Secretary Howard Lutnick faced difficult questions from the Senate Banking Committee in a hearing that questioned his ties to Nvidia and the tech giant's chips subverting export controls.",
+      "title": "Measles, AI and robots, unspent HIV money: Our top global health stories of 2026",
+      "summary": "Our readers are curious about all kinds of topics — take a look at the list of most viewed stories.",
       "source": "NPR",
       "lang": "en",
-      "link": "https://www.npr.org/2026/12/17/nx-s1-6078568/takeaways-lutnick-commerce-senate-nvidia",
-      "publishedAt": "Thu, 17 Dec 2026 13:25:13 -0500"
+      "link": "https://www.npr.org/2026/12/18/g-s1-156474/global-health-ai-ebola-foreign-aid-afghanistan-2026",
+      "publishedAt": "Fri, 18 Dec 2026 05:00:00 -0500"
     },
     {
-      "title": "U.S. population growth slows sharply as 17 states and Washington, D.C. see declines",
-      "summary": "A new Census report found the U.S. population grew slightly through the middle of 2026, but the nation also saw the largest number of states losing ground in a single year since World War II.",
+      "title": "Washington ditched a plan to teach kids to read. New research suggests it was working",
+      "summary": "The program, Reading First, was abandoned by Congress over concerns about its effectiveness. Years later, some researchers have a different view.",
       "source": "NPR",
       "lang": "en",
-      "link": "https://www.npr.org/2026/12/17/nx-s1-6078621/census-us-population-growth-slows",
-      "publishedAt": "Thu, 17 Dec 2026 11:34:58 -0500"
+      "link": "https://www.npr.org/2026/12/18/nx-s1-6069541/reading-first-worked-phonics-literacy",
+      "publishedAt": "Fri, 18 Dec 2026 05:00:00 -0500"
     },
     {
-      "title": "After taking abortion pills, most who go to the doctor want to know the drugs worked",
-      "summary": "A new study challenges a key claim from anti-abortion rights advocates about follow-up care after telemedicine abortion access.",
+      "title": "As data centers boom in Brazil, some Brazilians worry about climate impacts",
+      "summary": "Brazil is a hot spot for U.S. tech companies building data centers. As the government considers tax breaks for data centers powered by fossil fuels, Brazilians worry this could drag the country backwards.",
       "source": "NPR",
       "lang": "en",
-      "link": "https://www.npr.org/2026/12/17/nx-s1-6070804/abortion-mifepristone-misoprostol-guttmacher",
-      "publishedAt": "Thu, 17 Dec 2026 11:00:00 -0500"
+      "link": "https://www.npr.org/2026/12/18/nx-s1-6071035/brazil-us-tech-data-centers-natural-gas",
+      "publishedAt": "Fri, 18 Dec 2026 05:00:00 -0500"
     },
     {
-      "title": "Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's case",
-      "summary": "President Trump's veto came just before the transparency bill would have become law. And, Trump says the U.S. should replace him as the lawsuit's defendant because he made the statements as president.",
+      "title": "Large states say they won't enforce the federal hemp THC ban. How will that work?",
+      "summary": "The states' actions clear the way for businesses to produce and sell products containing more than 0.4 milligrams of THC, the psychoactive chemical in cannabis. But interstate commerce is a no-no.",
       "source": "NPR",
       "lang": "en",
-      "link": "https://www.npr.org/2026/12/17/g-s1-159899/up-first-newsletter-jeffrey-epstein-transparency-bill-trump-e-jean-carroll-howard-lutnick",
-      "publishedAt": "Thu, 17 Dec 2026 07:13:24 -0500"
+      "link": "https://www.npr.org/2026/12/18/nx-s1-6079811/hemp-ban-states-enforce",
+      "publishedAt": "Fri, 18 Dec 2026 05:00:00 -0500"
     }
   ],
   "sports": [
@@ -303,7 +302,7 @@
   "weather": [
     {
       "place": "İstanbul",
-      "tempC": 4,
+      "tempC": 11,
       "description": "clear sky",
       "high": 11,
       "low": 3
@@ -313,7 +312,7 @@
       "tempC": 10,
       "description": "overcast",
       "high": 10,
-      "low": 8
+      "low": 9
     }
   ],
   "facts": [
