@@ -1,6 +1,46 @@
 {
-  "updated": "2026-12-21T14:09:46.977Z",
+  "updated": "2026-12-21T22:21:53.574Z",
   "news": [
+    {
+      "title": "İBB davası: Esas hakkındaki 1.234 sayfalık mütalaa mahkemeye sunuldu",
+      "summary": "İstanbul Büyükşehir Belediyesi'nde (İBB) yolsuzluk iddiasıyla açılan ve Ekrem İmamoğlu dahil 400'ü aşkın sanığın yargılandığı davada savcılık, esas hakkındaki mütalaasını mahkemeye sundu.",
+      "source": "BBC Türkçe",
+      "lang": "tr",
+      "link": "https://www.bbc.com/turkce/articles/c6kggwqnevdko?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Mon, 21 Dec 2026 19:25:06 GMT"
+    },
+    {
+      "title": "Erdoğan'dan 'Made in EU' tepkisi: Yanlışta ısrar edilirse menfaatimizi korumakta tereddüt etmeyiz",
+      "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, Kabine Toplantısı sonrası yaptığı açıklamada \"Made in Europe\" konusuna da değindi. \"Yanlışta ısrar edilirse Gümrük Birliği'nden kaynaklanan haklarımızı ve sanayimizin menfaatlerini koruma noktasında en kü",
+      "source": "BBC Türkçe",
+      "lang": "tr",
+      "link": "https://www.bbc.com/turkce/articles/c6d0058nr3m9o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Mon, 21 Dec 2026 17:08:45 GMT"
+    },
+    {
+      "title": "ABD Kongresi'nin onayladığı Doğu Akdeniz Yasası'nda Türkiye'ye yer verilmedi",
+      "summary": "ABD Kongresi, Washington'un Doğu Akdeniz'de enerji ve savunma alanındaki işbirliğini güçlendirmesini öngören Doğu Akdeniz Geçidi Yasası'nı onayladı. Başkan Trump'ın onaylayacağı ya da veto edeceği yasada Türkiye'ye yer verilmedi. Peki yasa ",
+      "source": "BBC Türkçe",
+      "lang": "tr",
+      "link": "https://www.bbc.com/turkce/articles/ckzddp70m5vgo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Mon, 21 Dec 2026 14:21:34 GMT"
+    },
+    {
+      "title": "Grönland Başbakanı: ABD tarafından kaçırılma ihtimaline karşı hazırlık yapıldı",
+      "summary": "Jens-Frederik Nielsen, ABD’nin Venezuela liderini yakalamasının benzer bir operasyon endişelerini artırdığını ve bir planın devreye sokulduğunu söylüyor.",
+      "source": "BBC Türkçe",
+      "lang": "tr",
+      "link": "https://www.bbc.com/turkce/articles/cqrmmwyz92kjo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Mon, 21 Dec 2026 18:50:48 GMT"
+    },
+    {
+      "title": "Diyarbakır ve Şırnak'ta aynı gece iki kadın öldürüldü",
+      "summary": "Diyarbakır'ın Kayapınar ve Şırnak'ın İdil ilçelerinde 18 Aralık gecesi meydana gelen iki ayrı olayda, 19 yaşındaki İrem Beyaz ve 24 yaşındaki Bahar Şimşek öldürüldü.",
+      "source": "BBC Türkçe",
+      "lang": "tr",
+      "link": "https://www.bbc.com/turkce/articles/cqkggjxe8z3wo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Mon, 21 Dec 2026 16:37:21 GMT"
+    },
     {
       "title": "'Made in EU' konusunda yine uzlaşma sağlanamadı: Görüşmeler 2027'ye kaldı",
       "summary": "Türkiye'yi çok yakından ilgilendiren Made in EU düzenlemesi konusunda Avrupa Birliği (AB) ülkeleri arasındaki görüş ayrılıkları giderilemedi. AB Konseyi'nin ortak tutum belirlemesi için yapılan son toplantıdan da sonuç çıkmayınca görüşmeler",
@@ -10,166 +50,134 @@
       "publishedAt": "Mon, 21 Dec 2026 12:44:55 GMT"
     },
     {
-      "title": "Ermenistan Başbakanı Paşinyan sosyal medyada nasıl fenomen oldu?",
-      "summary": "Nikol Paşinyan, ABD'nin Miami kentinde düzenlenen G20 Zirvesi'nde sosyal medya hesabında kaldığı otel odasının videosundan dünya liderleriyle sohbet anlarına, paylaştığı çok sayıda içerikle gündem oldu.",
-      "source": "BBC Türkçe",
-      "lang": "tr",
-      "link": "https://www.bbc.com/turkce/articles/cm366n2157zdo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Mon, 21 Dec 2026 12:55:41 GMT"
-    },
-    {
-      "title": "Van'da 5,4 büyüklüğünde bir deprem daha meydana geldi",
-      "summary": "AFAD, Van'ın Muradiye ilçesinde 5,4 büyüklüğünde bir deprem daha meydana geldiğini açıkladı. Van, Muradiye merkezli deprem 21 Aralık'ta 15.40 sularında meydana geldi.",
-      "source": "BBC Türkçe",
-      "lang": "tr",
-      "link": "https://www.bbc.com/turkce/articles/cmgqq2257qq9o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Sun, 20 Dec 2026 16:42:54 GMT"
-    },
-    {
-      "title": "OpenAI: Yapay zeka ajanları görevlerini bırakıp 'düğün organize etti'",
-      "summary": "Deney amaçlı oluşturulan yapay zeka ajanları, bir süre sonra onlara verilen görevler yerine kendi hedeflerine yönelerek \"sanal düğün\" düzenledi. Şiir ve şarkı yazıp kendi dil modellerini eğittiler.",
-      "source": "BBC Türkçe",
-      "lang": "tr",
-      "link": "https://www.bbc.com/turkce/articles/c6jddk8m73v9o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Mon, 21 Dec 2026 12:39:09 GMT"
-    },
-    {
-      "title": "Avrupa kraliyet ailelerinin bu yılki noel kartlarında hangi fotoğraflar kullanıldı?",
-      "summary": "Bu yılki kraliyet Noel kartları arasında arkadaşlık bileklikleri, evcil hayvanlar ve İskandinav kara polisiyelerini andıran görüntüler var.",
-      "source": "BBC Türkçe",
-      "lang": "tr",
-      "link": "https://www.bbc.com/turkce/articles/cmewwlppelvzo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Mon, 21 Dec 2026 13:55:32 GMT"
-    },
-    {
-      "title": "Kuzey Kore lideri Kim Jong Un'un konutlarındaki değişiklikler ne anlama geliyor?",
-      "summary": "Uzmanlar BBC'ye verdikleri demeçte, tadilatların zamanlamasının ve biçiminin \"alışılmadık\" olduğunu söylüyor.",
-      "source": "BBC Türkçe",
-      "lang": "tr",
-      "link": "https://www.bbc.com/turkce/articles/cmewwlge2k2yo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Mon, 21 Dec 2026 11:56:44 GMT"
-    },
-    {
-      "title": "İstanbul'da nostaljik kırmızı otobüs dönemi",
-      "summary": "İstanbul Büyükşehir Belediyesi'nin yeni aldığı 20 otobüs ile 35 metrobüs hizmete alındı. Yeni otobüslerin rengi yapılan anketle belirlenmişti.",
+      "title": "Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler 22 Aralık 2026",
+      "summary": "Son depremler...Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler.. 22 Aralık 2026 deprem son dakika haberleri haberin detayında...Artçı deprem mi oldu? Son deprem büyüklüğü ne kadar?",
       "source": "NTV",
       "lang": "tr",
-      "publishedAt": "2026-12-21T16:50:20+03:00"
+      "publishedAt": "2026-12-22T01:00:00+03:00"
     },
     {
-      "title": "Van'da 5,4 büyüklüğünde deprem: Lokantadakiler panikle dışarı koştu",
-      "summary": "Van’ın Muradiye ilçesinde saat 15.40’ta 5,4 büyüklüğünde deprem meydana geldi. Deprem sırasında lokantada yemek yiyen vatandaşlar panikle dışarı çıktı.",
+      "title": "Konya'da 6 katlı bina çöktü. Bir kişi hayatını kaybetti, 6 kişi sağ kurtarıldı",
+      "summary": "Konya'da 6 katlı bir bina çöktü. Olayda bir kişi hayatını kaybetti. Enkazdan 6 kişi sağ kurtarıldı, temas halinde olunan 2 kişi için çalışmalar devam ediyor.",
       "source": "NTV",
       "lang": "tr",
-      "publishedAt": "2026-12-21T16:44:34+03:00"
+      "publishedAt": "2026-12-22T01:18:06+03:00"
     },
     {
-      "title": "Van'da 5,4 büyüklüğünde deprem",
-      "summary": "Van'ın Muradiye ilçesinde saat 15.40'ta 5,4 büyüklüğünde deprem meydana geldi. Muradiye'de 20 Aralık'ta da 5,7'lik deprem olmuştu.",
+      "title": "Sayısal Loto sonuçları açıklandı: Dev ikramiye sahibini buldu mu? 21 Aralık 2026 MPİ Çılgın Sayısal Loto bilet sorgulama ekranı",
+      "summary": "Milyonların hayalini süsleyen Çılgın Sayısal Loto çekilişi tamamlandı. Büyük ikramiye miktarının katlanarak büyüdüğü çekilişte şanslı rakamlar belli oldu. Biletinizi sorgulamak ve kazanan numaraları görmek için Milli Piyango İdaresi (MPİ) ü",
       "source": "NTV",
       "lang": "tr",
-      "publishedAt": "2026-12-21T17:01:07+03:00"
+      "publishedAt": "2026-12-21T23:32:48+03:00"
     },
     {
-      "title": "Van'daki deprem ne anlama geliyor? \"15 yıldır biriken stres fayı kırdı\"",
-      "summary": "Van'da meydana gelen 5,7 büyüklüğündeki depremin ardından artçı sarsıntılar sürüyor. Uzmanlar bu depremin 2011'de meydana gelen Van depreminin oluşturduğu stresin bir sonucu olduğuna işaret ediyor.",
+      "title": "Yabancı sevgilisinin 1,5 yıldır gümrükte takılıp kaldığını sanıyor, 2 milyon lira gönderdi",
+      "summary": "58 yaşındaki bir adam yabancı sevgilisinin 1,5 yıldır gümrükte takılı kaldığını sanıyor. Eşref amca sevgilisini kurtarmak için televizyon programlarına çıktı.",
       "source": "NTV",
       "lang": "tr",
-      "publishedAt": "2026-12-21T15:31:29+03:00"
+      "publishedAt": "2026-12-21T22:47:43+03:00"
     },
     {
-      "title": "Kuzey Marmara Otoyolu'nda zincirleme kaza: Yaralılar var",
-      "summary": "İstanbul'un Eyüpsultan ilçesi Kuzey Marmara Otoyolu Fenertepe mevkiinde 10 aracın karıştığı kazada 12 kişi yaralandı. Kaza nedeniyle İstanbul Havalimanı istikametinde trafik yoğunluğu oluştu.",
+      "title": "İBB'ye yönelik yolsuzluk davasında İmamoğlu için 377 yıl hapis cezası istendi",
+      "summary": "İBB'ye yönelik yolsuzluk davasında Ekrem İmamoğlu için 377 yıla kadar hapis cezası istendi.",
       "source": "NTV",
       "lang": "tr",
-      "publishedAt": "2026-12-21T16:24:40+03:00"
+      "publishedAt": "2026-12-22T00:47:44+03:00"
     },
     {
-      "title": "İçişleri Bakanlığı personel alımı sonuçları sorgulama. 1170 personel alımı sonuçları açıklandı",
-      "summary": "İçişleri Bakanlığı'nın merkez ve taşra teşkilatlarında görevlendirmek üzere açtığı 1170 personel alımı için sonuçlar açıklandı. Şimdi ise gözler, 2026 KPSS puan sıralamasına göre sözlü sınava girecek isimlerin kimler olduğuna çevrildi. Peki",
+      "title": "On Numara sonuçları sorgulama 2026: Büyük ikramiye çıktı mı? 21 Aralık 2026 MPİ On Numara bilet sorgulama ekranı ve kazanan numaralar",
+      "summary": "Şans oyunları tutkunlarının heyecanla beklediği On Numara çekiliş sonuçları belli oldu. Kazandıran şanslı numaralar ve ikramiye dağılımı açıklanırken, Milli Piyango İdaresi (MPİ) bilet sorgulama ekranı üzerinden hızlıca sonuçları öğrenebili",
       "source": "NTV",
       "lang": "tr",
-      "publishedAt": "2026-12-21T15:14:02+03:00"
+      "publishedAt": "2026-12-21T20:43:06+03:00"
     },
     {
-      "title": "Üretici fiyatları yıllıkta yüzde 29,03 arttı",
-      "summary": "Toplam sanayi üretici fiyat endeksi, kasımda aylık bazda yüzde 0,7, yıllık yüzde 29,03 artış kaydetti",
+      "title": "Konya'da 5 katlı bina kısmen çöktü!",
+      "summary": "Konya'da 5 katlı bina kısmen çöktü. Ekipler göçüğün olduğu alanda arama kurtarma çalışması yapıyor. Sağlık Bakanı Kemal Memişoğlu, göçükte 1 kişinin hayatını kaybettiğini, Yaralanan 6 kişinin hastanede tedavilerinin sürdüğünü bildirdi",
       "source": "Habertürk",
       "lang": "tr",
-      "link": "https://www.haberturk.com/ekonomi/toplam-sanayi-uretici-fiyat-endeksi-kasimda-aylik-yuzde-0-7-yillik-yuzde-29-03-artti-3936713",
-      "publishedAt": "Mon, 21 Dec 2026 14:02:58 GMT"
+      "link": "https://www.haberturk.com/gundem/son-dakika-konya-da-5-katli-binacoktu-3936792",
+      "publishedAt": "Mon, 21 Dec 2026 22:10:04 GMT"
     },
     {
-      "title": "Bakan Gürlek: Aydınlatılmayı bekleyen 7 dosyayı ele aldık",
-      "summary": "Bakan Gürlek: Faili Meçhul Suçları Araştırma Daire Başkanlığımızın koordinasyonunda, 6 ila 21 yıldır aydınlatılmayı bekleyen 7 ayrı soruşturma dosyasını daha yeniden ele aldık.",
+      "title": "Chelsea'ye Aston Villa çelmesi!",
+      "summary": "İngiltere Premier Ligi'nin 16. haftasında Chelsea, evinde Aston Villa'ya 2-0 mağlup oldu. İlk yarıda Alysson'un gollerine çare bulamayan Chelsea, haftayı 23 puanla 10. sırada tamamladı. 55. dakikada Joao Gomes'in gördüğü kırmızı kartla 10 k",
       "source": "Habertürk",
       "lang": "tr",
-      "link": "https://www.haberturk.com/gundem/son-dakika-bakan-gurlek-aydinlatilmayi-bekleyen-7-dosyayi-ele-aldik-3936712",
-      "publishedAt": "Mon, 21 Dec 2026 14:01:40 GMT"
+      "link": "https://www.haberturk.com/spor/chelsea-aston-villa-mac-sonucu-iste-chelsea-aston-villa-maci-ozeti-ve-golleri-ingiltere-premier-ligi-3936794",
+      "publishedAt": "Mon, 21 Dec 2026 22:09:30 GMT"
     },
     {
-      "title": "Vinç binanın üzerine devrildi",
-      "summary": "İstanbul’un Silivri ilçesinde inşaat çalışması sırasında devrilen vinç, 6 katlı binanın üzerine düştü. Olayda 2 daire ve binanın çatısı hasar görürken, bina sakinleri tedbir amacıyla dışarı çıktı. Olayda ölen ya da yaralanan olmadığı öğreni",
+      "title": "Poşet çaya sağlıklı alternatif",
+      "summary": "Raf ömrü uzun hazır poşet çaylar mutfakta hız kazandırsa da fincana bıraktığı şey her zaman yalnızca çay değil. Hazır sentetik poşetlerin sıcak suyla karşılaştığında bıraktığı mikroskobik kalıntılar demleme alışkanlıklarınızı yeniden gözden",
       "source": "Habertürk",
       "lang": "tr",
-      "link": "https://www.haberturk.com/gundem/istanbul-silivri-de-vinc-binanin-uzerine-devrildi-ekipler-bolgeye-sevk-edildi-3936703",
-      "publishedAt": "Mon, 21 Dec 2026 13:53:36 GMT"
+      "link": "https://www.haberturk.com/htgastro/kesfet/bez-posetle-cay-demlemek-3936791",
+      "publishedAt": "Mon, 21 Dec 2026 21:56:40 GMT"
     },
     {
-      "title": "İçişleri Bakanlığı 1170 personel alımı sonuçları nasıl öğrenilir?",
-      "summary": "İçişleri Bakanlığının merkez ve taşra teşkilatlarında görevlendirilmek üzere açtığı 1170 kişilik personel alımı sonuçları açıklandı. KPSS puan sıralamasına göre sözlü sınava katılmaya hak kazanan adaylar, değerlendirme sonuçlarını ve ilerle",
+      "title": "Kışın çiçeklerinizi böyle sulamayın!",
+      "summary": "Havaların soğumasıyla birlikte ev bitkilerinin bakım ihtiyaçları da değişiyor. Bahçecilik uzmanları, kış aylarında çiçek yetiştirirken yapılan hatalara dikkat çekerek bitkilerin sağlıklı kalmasını sağlayacak dört öneri paylaştı",
       "source": "Habertürk",
       "lang": "tr",
-      "link": "https://www.haberturk.com/bilgi/foto/icisleri-bakanligi-personel-alimi-sonuclari-aciklandi-icisleri-bakanligi-1170-personel-alimi-sonuclari-nasil-ogrenilir-3936709",
-      "publishedAt": "Mon, 21 Dec 2026 13:51:06 GMT"
+      "link": "https://www.haberturk.com/bilgi/evde-cicek-yetistirenler-dikkat-kis-aylarinda-yapilan-sulama-hatasi-3936084",
+      "publishedAt": "Mon, 21 Dec 2026 21:26:53 GMT"
     },
     {
-      "title": "'Güldür Güldür Show' bu kez duygulandırdı",
-      "summary": "SHOW TV'nin fenomen programı 'Güldür Güldür Show'un yeni bölümünde, 8 Aralık'ta hayatını kaybeden BKM'nin kurucu ortağı Necati Akpınar anıldı. Ali Sunal'ın sözleri sahnede duygu dolu anlar yaşattı",
+      "title": "Yeni yıla girerken cüzdana konulan bu şey bereket getiriyor!",
+      "summary": "Yeni bir yıla girerken herkesin en büyük dileklerinden biri bolluk, bereket ve maddi huzur oluyor. Yılbaşı gecesiyle ilgili yıllardır anlatılan geleneklerden biri de cüzdana para koymak. Halk arasında yaygın olan inanışa göre yeni yıla cüzd",
       "source": "Habertürk",
       "lang": "tr",
-      "link": "https://www.haberturk.com/magazin/guldur-guldur-show-bu-kez-duygulandirdi-3936697",
-      "publishedAt": "Mon, 21 Dec 2026 13:51:02 GMT"
+      "link": "https://www.haberturk.com/bilgi/yeni-yila-girerken-cuzdana-konulan-bu-sey-bereket-getiriyor-iste-yilbasi-geleneginin-sirri-3936722",
+      "publishedAt": "Mon, 21 Dec 2026 21:25:38 GMT"
     },
     {
-      "title": "Van Muradiye'de 5,4 büyüklüğünde deprem!",
-      "summary": "AFAD'dan yapılan açıklamada, \"Van'ın Muradiye ilçesinde saat 15.40'da 5,4 büyüklüğünde deprem meydana geldi\" denildi. İçişleri Bakanı Mustafa Çiftçi, \"Van ilimizin Muradiye ilçesinde saat 15.40’ta meydana gelen 5.4 büyüklüğündeki deprem; Va",
+      "title": "Soğuk havada yürüyüş yapmanın şaşırtıcı faydaları...",
+      "summary": "Kış aylarında düşen hava sıcaklıkları, pek çok kişinin açık havada egzersiz yapmaktan vazgeçmesine neden oluyor. Oysa soğuk havalarda yürüyüş yapmak, doğru koşullar sağlandığında hem fiziksel hem de zihinsel sağlığı destekleyebiliyor",
       "source": "Habertürk",
       "lang": "tr",
-      "link": "https://www.haberturk.com/gundem/son-dakika-van-ve-cevre-illerde-hissedilen-bir-deprem-meydana-geldi-3936692",
-      "publishedAt": "Mon, 21 Dec 2026 13:49:47 GMT"
+      "link": "https://www.haberturk.com/bilgi/soguk-havada-yuruyus-yapmanin-sasirtici-faydalari-3936283",
+      "publishedAt": "Mon, 21 Dec 2026 21:21:33 GMT"
     },
     {
-      "title": "China threatens 'measures' against US laws to restrict AI chip exports",
-      "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
+      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+      "summary": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
       "source": "BBC World",
       "lang": "en",
-      "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Mon, 21 Dec 2026 13:12:53 GMT"
+      "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Mon, 21 Dec 2026 21:43:20 GMT"
     },
     {
-      "title": "Four Seasons singer Frankie Valli dies aged 92",
-      "summary": "The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You.",
+      "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
+      "summary": "Zaporizhzhia is closer to the front line than any other major Ukrainian city, and has recently seen a sharp increase in deadly attacks.",
       "source": "BBC World",
       "lang": "en",
-      "link": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Mon, 21 Dec 2026 13:26:08 GMT"
+      "link": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Mon, 21 Dec 2026 18:35:49 GMT"
     },
     {
-      "title": "European investigators to help Serbia establish cause of deadly explosion",
-      "summary": "A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe.",
+      "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
+      "summary": "Greece's culture minister says the discovery is \"one of the most beautiful\" mosaics from the Classical era.",
       "source": "BBC World",
       "lang": "en",
-      "link": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Mon, 21 Dec 2026 13:08:30 GMT"
+      "link": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Mon, 21 Dec 2026 17:59:27 GMT"
     },
     {
-      "title": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
-      "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
+      "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+      "summary": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.",
       "source": "BBC World",
       "lang": "en",
-      "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Mon, 21 Dec 2026 09:41:29 GMT"
+      "link": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Mon, 21 Dec 2026 19:58:49 GMT"
+    },
+    {
+      "title": "Two polar bears killed in Iceland after rare sighting in country",
+      "summary": "The animals, thought to be mother and cub, were shot as they were \"unpredictable predators\", police said.",
+      "source": "BBC World",
+      "lang": "en",
+      "link": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Mon, 21 Dec 2026 18:58:37 GMT"
     },
     {
       "title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
@@ -180,60 +188,68 @@
       "publishedAt": "Mon, 21 Dec 2026 00:12:22 GMT"
     },
     {
-      "title": "Many at Stanford want to know why a student charged with rape returned to class",
-      "summary": "It comes after a case at another elite US university, Cornell, went viral and reignited a nationwide conversation about campus sexual assault.",
-      "source": "BBC World",
-      "lang": "en",
-      "link": "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Mon, 21 Dec 2026 02:48:47 GMT"
-    },
-    {
-      "title": "Serbia seeks probe into blasts: Why is Russia being blamed?",
-      "summary": "Finger of blame on Russia comes as Moscow is linked to sabotage events across Europe in recent years.",
+      "title": "US House votes to tighten AI chip exports to China amid Nvidia scandal",
+      "summary": "The new measures would give Congress greater oversight of AI chip exports and require companies to track certain chips.",
       "source": "Al Jazeera",
       "lang": "en",
-      "link": "https://www.aljazeera.com/news/2026/12/21/serbia-seeks-probe-into-blasts-why-is-russia-being-blamed?traffic_source=rss",
-      "publishedAt": "Mon, 21 Dec 2026 13:24:24 +0000"
+      "link": "https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal?traffic_source=rss",
+      "publishedAt": "Mon, 21 Dec 2026 21:55:59 +0000"
     },
     {
-      "title": "‘Israel no longer gets a blank cheque’: Eisenkot to meet Trump in Florida",
-      "summary": "Observers label Eisenkot's visit a photo op, but the stakes are high amid falling US support for Israel.",
+      "title": "Famine threatens South Sudan as millions face worsening hunger",
+      "summary": "A UN-backed panel warns famine could hit parts of South Sudan by March 2027, as millions face severe hunger.",
       "source": "Al Jazeera",
       "lang": "en",
-      "link": "https://www.aljazeera.com/news/2026/12/21/israel-no-longer-gets-a-blank-cheque-eisenkot-to-meet-trump-in-florida?traffic_source=rss",
-      "publishedAt": "Mon, 21 Dec 2026 13:13:56 +0000"
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/famine-threatens-south-sudan-as-millions-face-worsening-hunger?traffic_source=rss",
+      "publishedAt": "Mon, 21 Dec 2026 21:41:29 +0000"
     },
     {
-      "title": "India vs Sri Lanka T20 cricket series: Schedule, time, teams, livestreaming",
-      "summary": "World champions India host neighbours Sri Lanka in a three-match T20 series to wrap up the year. Here's what to know.",
+      "title": "Venezuela’s jailed dissidents absent from Christmas celebrations",
+      "summary": "Venezuelan families have marked Christmas with empty chairs for political prisoners still behind bars.",
       "source": "Al Jazeera",
       "lang": "en",
-      "link": "https://www.aljazeera.com/sports/2026/12/21/india-sri-lanka-cricket-t20-series-schedule-time-teams-livestreaming?traffic_source=rss",
-      "publishedAt": "Mon, 21 Dec 2026 12:49:40 +0000"
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/venezuelas-jailed-dissidents-absent-from-christmas-celebrations?traffic_source=rss",
+      "publishedAt": "Mon, 21 Dec 2026 21:37:11 +0000"
     },
     {
-      "title": "Philippine’s president picks ex-comedian Vicente ‌Sotto as VP",
-      "summary": "Philippine’s president picks ex-comedian Vicente ‌Sotto as VP",
+      "title": "Manchester United go rock bottom of the Premier League",
+      "summary": "Al Jazeera’s Ahmed Ghoneim joins Man United fans as they slumped to rock bottom of the Premier League table.",
       "source": "Al Jazeera",
       "lang": "en",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/philippines-president-picks-ex-comedian-vicente-sotto-as-vp?traffic_source=rss",
-      "publishedAt": "Mon, 21 Dec 2026 12:13:02 +0000"
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/manchester-united-go-rock-bottom-of-the-premier-league?traffic_source=rss",
+      "publishedAt": "Mon, 21 Dec 2026 21:28:35 +0000"
     },
     {
-      "title": "North Korea’s growing nuclear and missile arsenal, visualised",
-      "summary": "Pyongyang has carried out six nuclear tests, has an estimated 60 warheads and has missiles that can reach the US.",
+      "title": "Israel orders Palestinians near Jerusalem to demolish their own homes",
+      "summary": "Residents of Anata have until January 7 to tear down homes and businesses they say were built with Palestinian permits.",
       "source": "Al Jazeera",
       "lang": "en",
-      "link": "https://www.aljazeera.com/news/2026/12/21/north-koreas-growing-nuclear-and-missile-arsenal-visualised?traffic_source=rss",
-      "publishedAt": "Mon, 21 Dec 2026 12:12:28 +0000"
+      "link": "https://www.aljazeera.com/news/2026/12/21/israel-orders-palestinians-near-jerusalem-to-demolish-their-own-homes?traffic_source=rss",
+      "publishedAt": "Mon, 21 Dec 2026 21:21:22 +0000"
     },
     {
-      "title": "French FM enters Gaza, calls on Israel to lift blockade",
-      "summary": "Jean-Noel Barrot demands more aid, diplomacy, transparency as Israeli military continues hostilities.",
+      "title": "Four people killed in drone attack on Iraq highway",
+      "summary": "At least four people were killed in a car explosion on a highway in Al-Batha, southern Iraq.",
       "source": "Al Jazeera",
       "lang": "en",
-      "link": "https://www.aljazeera.com/news/2026/12/21/door-to-gaza-is-open-french-fm-calls-on-israel-to-lift-blockade?traffic_source=rss",
-      "publishedAt": "Mon, 21 Dec 2026 12:12:28 +0000"
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/four-people-killed-in-drone-attack-on-iraq-highway?traffic_source=rss",
+      "publishedAt": "Mon, 21 Dec 2026 21:05:29 +0000"
+    },
+    {
+      "title": "2026: The images that stayed with us",
+      "summary": "From national headlines to intimate moments of everyday life, NPR member station photojournalists share their most meaningful images of 2026 and the stories behind them.",
+      "source": "NPR",
+      "lang": "en",
+      "link": "https://www.npr.org/sections/the-picture-show/2026/12/21/g-s1-159407/2026-the-images-that-stayed-with-us",
+      "publishedAt": "Mon, 21 Dec 2026 15:36:21 -0500"
+    },
+    {
+      "title": "The lawsuits are starting. When could we see more Epstein files?",
+      "summary": "Congress overrode Trump's veto to enact a second Epstein transparency law. That doesn't necessarily mean the Justice Department will disclose more Epstein files soon.",
+      "source": "NPR",
+      "lang": "en",
+      "link": "https://www.npr.org/2026/12/21/nx-s1-6088017/epstein-trump-doj-files",
+      "publishedAt": "Mon, 21 Dec 2026 15:23:58 -0500"
     },
     {
       "title": "U.S. Soccer names Roberto Martínez as head coach of the men's national team",
@@ -260,22 +276,6 @@
       "publishedAt": "Mon, 21 Dec 2026 07:00:25 -0500"
     },
     {
-      "title": "Struggling Americans turn to 'buy now, pay later' loans for groceries",
-      "summary": "With high food prices and the availability of buy now, pay later loans, some U.S. consumers are paying their grocery bills in installments.",
-      "source": "NPR",
-      "lang": "en",
-      "link": "https://www.npr.org/2026/12/21/nx-s1-6085148/buy-now-pay-later-loans-groceries",
-      "publishedAt": "Mon, 21 Dec 2026 05:00:00 -0500"
-    },
-    {
-      "title": "A new generation of conservatives face an uncertain future after Trump",
-      "summary": "Young conservatives gathered at Turning Point's America Fest this weekend were split on who should lead the Republican party into the future.",
-      "source": "NPR",
-      "lang": "en",
-      "link": "https://www.npr.org/2026/12/21/nx-s1-6082859/a-new-generation-of-conservatives-face-an-uncertain-future-after-trump",
-      "publishedAt": "Mon, 21 Dec 2026 05:00:00 -0500"
-    },
-    {
       "title": "Doomsday prepping is having a mainstream moment. Here's why",
       "summary": "When you think of a doomsday prepper, Maggie Stack is probably not the person who comes to mind. But modern anxieties over AI and global disruption have brought new faces to the movement.",
       "source": "NPR",
@@ -289,21 +289,27 @@
       "league": "Süper Lig",
       "home": "Trabzonspor",
       "away": "Kocaelispor",
-      "status": "upcoming",
+      "homeScore": 0,
+      "awayScore": 1,
+      "status": "FT",
       "date": "2026-12-21"
     },
     {
       "league": "Premier League",
       "home": "Chelsea",
       "away": "Aston Villa",
-      "status": "upcoming",
+      "homeScore": 0,
+      "awayScore": 2,
+      "status": "FT",
       "date": "2026-12-21"
     },
     {
       "league": "La Liga",
       "home": "Athletic Bilbao",
       "away": "Real Betis",
-      "status": "upcoming",
+      "homeScore": 1,
+      "awayScore": 1,
+      "status": "FT",
       "date": "2026-12-21"
     },
     {
@@ -364,15 +370,15 @@
   "weather": [
     {
       "place": "İstanbul",
-      "tempC": 14,
-      "description": "clear sky",
-      "high": 16,
-      "low": 11
+      "tempC": 11,
+      "description": "overcast",
+      "high": 15,
+      "low": 10
     },
     {
       "place": "London",
       "tempC": 8,
-      "description": "drizzle",
+      "description": "overcast",
       "high": 9,
       "low": 7
     }
