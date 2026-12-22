@@ -1,13 +1,21 @@
 {
-  "updated": "2026-12-22T13:26:55.478Z",
+  "updated": "2026-12-22T20:40:12.826Z",
   "news": [
     {
-      "title": "Konya'da güçlendirme çalışması yapılan binadaki çökmede can kaybı 2'ye çıktı",
-      "summary": "Konya'da altı katlı binadaki çökme sonucu toplam 11 kişi enkazdan çıkarılırken, aranan bir kişinin daha cenazesine ulaşılmasıyla can kaybı ikiye çıktı.",
+      "title": "Yeni asgari ücret 36 bin 521 lira oldu",
+      "summary": "2027 yılı için asgari ücret 36 bin 521 lira olarak belirlendi. Bu bir önceki döneme göre yaklaşık %30 artış anlamına geliyor. TÜRK-İŞ \"açıklanan asgari ücretin işçilerin yaşadığı geçim sıkıntısını gidermekten ve insanca yaşam koşullarını sa",
       "source": "BBC Türkçe",
       "lang": "tr",
-      "link": "https://www.bbc.com/turkce/articles/cqd00518dprjo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Tue, 22 Dec 2026 11:54:54 GMT"
+      "link": "https://www.bbc.com/turkce/articles/cqlykj3lmlv2o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Tue, 22 Dec 2026 19:44:35 GMT"
+    },
+    {
+      "title": "Özgür Özel dahil dört milletvekilinin dokunulmazlık dosyası Meclis'te",
+      "summary": "Yeni Parti Genel Başkanı Özgür Özel ve Yeni Partili milletvekilleri Veli Ağbaba ve Umut Akdoğan ile Bağımsız Milletvekili Mustafa Sarıgül'ün dokunulmazlıklarının kaldırılmasına ilişkin fezleke TBMM'de Karma Komisyona havale edildi.",
+      "source": "BBC Türkçe",
+      "lang": "tr",
+      "link": "https://www.bbc.com/turkce/articles/cwy80290m3pdo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Tue, 22 Dec 2026 14:40:16 GMT"
     },
     {
       "title": "İBB davası: Mütalaada neler var, İmamoğlu ne tepki verdi?",
@@ -18,6 +26,22 @@
       "publishedAt": "Tue, 22 Dec 2026 12:51:18 GMT"
     },
     {
+      "title": "Maradona'nın ölümüne ilişkin davada sağlık ekibinden altı kişi suçlu bulundu",
+      "summary": "Mahkeme, Maradona'nın 2020'deki ölümünden dolayı sağlık ekibinin altı üyesini cezai olarak sorumlu buldu.",
+      "source": "BBC Türkçe",
+      "lang": "tr",
+      "link": "https://www.bbc.com/turkce/articles/cq7881mx3z17o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Tue, 22 Dec 2026 16:18:03 GMT"
+    },
+    {
+      "title": "Alzheimer tedavisinde umut veren yeni ilaç: İlk denemeler ne gösteriyor?",
+      "summary": "İlaç, sağlıklı gönüllülerde hastalıkla bağlantılı tau proteininin seviyelerini düşürdü ancak demans hastalarına fayda sağlayıp sağlayamayacağını söylemek için henüz çok erken.",
+      "source": "BBC Türkçe",
+      "lang": "tr",
+      "link": "https://www.bbc.com/turkce/articles/c6kggmx4zxyko?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Tue, 22 Dec 2026 14:11:50 GMT"
+    },
+    {
       "title": "Trump - Eisenkot görüşmesinden neler bekleniyor?",
       "summary": "ABD Başkanı Donald Trump, İsrail'in yeni başbakanı Gadi Eisenkot'u salı günü Mar-a-Lago'daki malikanesinde ağırlayacak. İki liderin ilk yüz yüze görüşmesi, İran, Gazze, Suriye ve Lübnan politikalarında belirleyici olabilir.",
       "source": "BBC Türkçe",
@@ -26,214 +50,230 @@
       "publishedAt": "Tue, 22 Dec 2026 08:53:24 GMT"
     },
     {
-      "title": "'Bir nesle travma yaşatmak istiyorlar': İranlılar artan işkence ve idamları anlatıyor",
-      "summary": "İnsan hakları örgütleri, İran'da siyasi tutukluların onlarca yıldır görülmemiş bir hızla idam edildiğini söylüyor.",
-      "source": "BBC Türkçe",
-      "lang": "tr",
-      "link": "https://www.bbc.com/turkce/articles/cw244peg83l7o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Tue, 22 Dec 2026 10:37:16 GMT"
-    },
-    {
-      "title": "Kanada neden vatandaşlarından nakit para bulundurmalarını istiyor?",
-      "summary": "Kanada'da devlet yetkilileri, finans kuruluşlarına yönelik yapay zeka destekli siber saldırı endişesinin artması üzerine sisteme güveni artırıcı açıklamalar yapmaya devam ediyor.",
-      "source": "BBC Türkçe",
-      "lang": "tr",
-      "link": "https://www.bbc.com/turkce/articles/cm4ggd2vd4d9o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Tue, 22 Dec 2026 06:57:59 GMT"
-    },
-    {
-      "title": "Asgari Ücret Tespit Komisyonu'nun üçüncü toplantısı bugün yapılacak",
-      "summary": "Asgari Ücret Tespit Komisyonu 2027 yılında geçerli olacak yeni asgari ücreti belirlemek için üçüncü toplantı bugün 16.30'da yapılacak.",
-      "source": "BBC Türkçe",
-      "lang": "tr",
-      "link": "https://www.bbc.com/turkce/articles/cqlykj3lmlv2o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Tue, 22 Dec 2026 11:32:37 GMT"
-    },
-    {
-      "title": "100 liradan satıldı, uygun fiyatıyla tezgahın gözdesi oldu",
-      "summary": "Tekirdağ'ın Süleymanpaşa ilçesinde kurulan salı pazarında balık tezgahlarının en uygun fiyatlı ürünü istavrit oldu.",
+      "title": "TSK'ya teslim edilen KIZILELMA sayısı 5'e yükseldi",
+      "summary": "Türkiye'nin ilk insansız savaş uçağı Kızılelma'da yeni teslimat yapıldı. 2 uçak daha güvenlik güçlerine teslim edildi. Böylece envanterdeki KIZILELMA sayısı 5'e yükseldi.",
       "source": "NTV",
       "lang": "tr",
-      "publishedAt": "2026-12-22T15:59:07+03:00"
+      "publishedAt": "2026-12-22T22:39:29+03:00"
     },
     {
-      "title": "Faizsiz evlilik kredisi desteği artıyor. Yeni tutarlar 1 Ocak'ta geçerli olacak",
-      "summary": "Aile ve Gençlik Fonu kapsamında evlenecek gençlere verilen iki yıl geri ödemesiz faizsiz kredi desteği, yeni yılla birlikte yaş grubuna göre 250 bin ve 300 bin liraya yükselecek.",
+      "title": "Süper Loto çekiliş sonuçları belli oldu: 22 Aralık 2026 MPİ Süper Loto kazandıran numaraları sorgulama ekranı",
+      "summary": "Süper Loto sonuçları için beklenen an geldi. Milyonlarca liralık büyük ikramiyenin sahibini bulup bulmadığı merak ediliyor. Süper Loto oyununda 6 bilen büyük ikramiyeyi almaya hak kazanırken; 5, 4, 3 ve 2 bilenler de farklı oranlarda ikrami",
       "source": "NTV",
       "lang": "tr",
-      "publishedAt": "2026-12-22T15:46:46+03:00"
+      "publishedAt": "2026-12-22T21:48:37+03:00"
     },
     {
-      "title": "THY'nin milyonlarca transit yolcusu Türk turizminin yeni hedefi",
-      "summary": "Kültür ve Turizm Bakanı Mehmet Nuri Ersoy, Antalya’da düzenlenen Türk Hava Yolları Yönetim Zirvesi 2027’de Türk turizminin yeni dönem hedeflerini açıkladı.",
+      "title": "Cumhurbaşkanı Erdoğan: Türk ismi dar bir alana sıkıştırılamaz",
+      "summary": "Cumhurbaşkanı Erdoğan, Türk sineması tartışmasına ilişkin, \"Amerikan sineması gibi tabirleri rahatça kullananların söz konusu Türk sineması olunca farklı bir tavır içine girmeleri izaha muhtaç\" dedi.",
       "source": "NTV",
       "lang": "tr",
-      "publishedAt": "2026-12-22T15:23:00+03:00"
+      "publishedAt": "2026-12-22T23:30:45+03:00"
     },
     {
-      "title": "Gaziantep'te fizyoterapi merkezinde yangın. Biri bebek, 3 ölü",
-      "summary": "Gaziantep'in Şahinbey ilçesindeki bir fizyoterapi merkezinde çıkan yangında biri bebek 3 kişi yaşamını yitirdi.",
+      "title": "Özgür Özel ve 3 milletvekilinin dokunulmazlık dosyaları Meclis'te",
+      "summary": "Yeni Parti Genel Başkanı Özgür Özel dahil 4 milletvekilinin dokunulmazlıklarının kaldırılmasına ilişkin fezleke TBMM Başkanlığı'na sunuldu.",
       "source": "NTV",
       "lang": "tr",
-      "publishedAt": "2026-12-22T15:51:30+03:00"
+      "publishedAt": "2026-12-22T18:28:12+03:00"
     },
     {
-      "title": "Meteorolojiden kuvvetli sağanak uyarısı: Su baskını ve sele dikkat",
-      "summary": "Meteoroloji Genel Müdürlüğü, Marmara Bölgesi'nin batı kesimleri için kuvvetli sağanak uyarısı yaptı.",
+      "title": "SelçukSports hakkında 3 yıla kadar hapis talebi",
+      "summary": "Süper Lig maçlarını kaçak olarak yayınladığı belirlenen ve \"Selçuksports\" olarak bilinen Selçuk Yılmaz hakkında 3 yıla kadar hapis talep edildi.",
       "source": "NTV",
       "lang": "tr",
-      "publishedAt": "2026-12-22T15:12:07+03:00"
+      "publishedAt": "2026-12-22T18:06:32+03:00"
     },
     {
-      "title": "Vatman Sude gözyaşlarına boğuldu: \"Yüreğimde acı hissettim\"",
-      "summary": "Kocaeli'de raylar üzerinde yaralı kediyi fark ederek tramvayı durduran vatman Sude Çelebi, \"O canlının orada can havliyle bir o yana bir bu yana koşması içimi yaraladı. Yüreğimde acı hissettim.\" dedi.",
+      "title": "Ömer Çelik'ten Özgür Özel'e tepki. \"Seviyesiz sözleri kınıyoruz\"",
+      "summary": "AK Parti Sözcüsü Ömer Çelik, Yeni Parti Genel Başkanı Özgür Özel'in Cumhurbaşkanı Erdoğan'a yönelik sözlerini kınadı.",
       "source": "NTV",
       "lang": "tr",
-      "publishedAt": "2026-12-22T14:46:20+03:00"
+      "publishedAt": "2026-12-22T17:20:19+03:00"
     },
     {
-      "title": "Konya'da 6 katlı bina kısmen çöktü!",
-      "summary": "Konya'nın Karatay ilçesinde 6 katlı bir bina kısmen çöktü. 11 kişi sağ olarak kurtarıldı, 2 kişi hayatını kaybetti. Yürütülen soruşturma kapsamında 6 şüpheli gözaltına alındı. Gözaltına alınanların binayı güçlendirme işlemlerini yapan şirke",
+      "title": "Doğum parası ne kadar oldu?",
+      "summary": "2027 doğum parası ne kadar oldu? sorusu brüt asgari ücretin 42 bin 966 TL'ye yükselmesinin ardından araştırılmaya başlandı. Yeni yıl öncesinde asgari ücret zammının netleşmesiyle birlikte doğum izni parası, analık ödeneği, yarım çalışma öde",
       "source": "Habertürk",
       "lang": "tr",
-      "link": "https://www.haberturk.com/gundem/son-dakika-konya-da-5-katli-binacoktu-3936792",
-      "publishedAt": "Tue, 22 Dec 2026 13:20:02 GMT"
+      "link": "https://www.haberturk.com/bilgi/foto/2027-dogum-parasi-ne-kadar-oldu-zamli-dogum-izni-yarim-calisma-ve-kisa-calisma-odenegi-kac-tl-3937069",
+      "publishedAt": "Tue, 22 Dec 2026 20:27:40 GMT"
     },
     {
-      "title": "TikTok’tan Ekonomik ve Sosyal Etki Raporu",
-      "summary": "TikTok'un Türkiye'deki ilk Ekonomik ve Sosyal Etkisi Raporu yayımlandı. Rapor, platform aracılığıyla gerçekleşen faaliyetlerin Türkiye ekonomisine 2,5 milyar dolarlık GSYH katkısı sağladığını ve 33 binden fazla tam zamanlı işe eşdeğer istih",
+      "title": "Yapay zekada yeni eşik",
+      "summary": "ABD'li yapay zeka şirketi Anthropic'in 2027 ortalarına kadar kısıtlı insan müdahalesiyle yapay zekanın kendi kendini geliştirebileceği bir seviyeye geleceğini beklediği öne sürüldü.",
       "source": "Habertürk",
       "lang": "tr",
-      "link": "https://www.haberturk.com/ekonomi/tiktok-un-turkiye-deki-ilk-ekonomik-ve-sosyal-etki-raporu-yayimlandi-3936977",
-      "publishedAt": "Tue, 22 Dec 2026 13:18:23 GMT"
+      "link": "https://www.haberturk.com/ekonomi/financial-times-anthropic-2027-de-kendi-kendini-gelistiren-bir-yapay-zekanin-ortaya-cikmasini-bekliyor-3937080",
+      "publishedAt": "Tue, 22 Dec 2026 20:24:02 GMT"
     },
     {
-      "title": "Doktor maaşı şekilleniyor!",
-      "summary": "Doktor maaşı 2027 Ocak ayında memur zammı ve enflasyon farkıyla yeniden hesaplanacak. TÜİK'in kasım ayı enflasyon verileriyle memurlar için beş aylık zam oranı yaklaşık yüzde 7,44'e ulaşırken 1/4 derecedeki uzman doktorun 170 bin 730 TL ola",
+      "title": "Gençlik ve Spor Bakanlığı personel alımı yapıyor",
+      "summary": "Gençlik ve Spor Bakanlığı personel alımı başvuruları devam ediyor. KPSS’siz Gençlik ve Spor Bakanlığı personel alımı başvuruları aralık ayı içerisinde tamamlanacak. Yerleştirme işlemlerinde KPSS puanı, yazılı sınav veya sözlü mülakat uygula",
       "source": "Habertürk",
       "lang": "tr",
-      "link": "https://www.haberturk.com/bilgi/foto/doktor-maasi-ne-kadar-kac-tl-olacak-2027-ocak-uzman-doktor-ve-pratisyen-hekim-maasi-kac-tl-3936873",
-      "publishedAt": "Tue, 22 Dec 2026 13:13:56 GMT"
+      "link": "https://www.haberturk.com/bilgi/foto/genclik-ve-spor-bakanligi-personel-alimi-basvuru-ekrani-2026-kpss-siz-genclik-ve-spor-bakanligi-personel-alimi-basvuru-sonuclari-ne-zaman-aciklanacak-3936284",
+      "publishedAt": "Tue, 22 Dec 2026 20:23:55 GMT"
     },
     {
       "title": "Öğretmen maaşı ne kadar, kaç TL olacak?",
-      "summary": "Memur maaş zammının belli olmasıyla öğretmen maaşı şekillenecek. Ocak 2027'de öğretmen maaşlarına memur toplu sözleşme zammı ve 2026 Temmuz-Aralık döneminden kaynaklanan enflasyon farkı yansıtılacak. Peki Öğretmen maaşı ne kadar, kaç TL ola",
+      "summary": "Memur maaş zammının belli olmasıyla öğretmen maaşları da yeniden şekillenecek. 1 Ocak 2027 itibarıyla geçerli olacak yeni asgari ücret net 36 bin 521 TL, brüt 42 bin 939 TL olarak açıklandı. Yüzde 30 zamla belirlenen asgari ücretin ardından",
       "source": "Habertürk",
       "lang": "tr",
       "link": "https://www.haberturk.com/bilgi/foto/ogretmen-maasi-ne-kadar-kac-tl-olacak-2027-ocak-ta-ogretmen-memur-maasi-hesaplama-tablosu-3936907",
-      "publishedAt": "Tue, 22 Dec 2026 13:13:51 GMT"
+      "publishedAt": "Tue, 22 Dec 2026 20:22:46 GMT"
     },
     {
-      "title": "Yeni yıla girerken cüzdana konulan bu şey bereket getiriyor!",
-      "summary": "Yeni bir yıla girerken herkesin en büyük dileklerinden biri bolluk, bereket ve maddi huzur oluyor. Yılbaşı gecesiyle ilgili yıllardır anlatılan geleneklerden biri de cüzdana para koymak. Halk arasında yaygın olan inanışa göre yeni yıla cüzd",
+      "title": "KIZILELMA sayısı 5'e yükseldi",
+      "summary": "Baykar tarafından milli ve özgün olarak geliştirilen Türkiye'nin ilk insansız savaş uçağı KIZILELMA'nın teslimatları sürüyor. Kabul testlerini başarıyla tamamlayan iki uçağın daha güvenlik güçlerine teslim edilmesiyle envanterdeki KIZILELMA",
       "source": "Habertürk",
       "lang": "tr",
-      "link": "https://www.haberturk.com/bilgi/yeni-yila-girerken-cuzdana-konulan-bu-sey-bereket-getiriyor-iste-yilbasi-geleneginin-sirri-3936722",
-      "publishedAt": "Tue, 22 Dec 2026 13:13:45 GMT"
+      "link": "https://www.haberturk.com/ekonomi/kabul-testlerini-tamamlayan-iki-kizilelma-daha-guvenlik-guclerine-teslim-edildi-3937067",
+      "publishedAt": "Tue, 22 Dec 2026 20:18:10 GMT"
     },
     {
-      "title": "Hemşire maaşı ne kadar, kaç TL olacak?",
-      "summary": "2027 Ocak zamlı hemşire maaşı için milyonlarca sağlık çalışanının geri sayımı başladı. TÜİK tarafından açıklanan 5 aylık enflasyon verileri sonrası hemşire maaş zammı hesaplama tabloları şekillenirken, gözler Aralık ayı enflasyon rakamların",
+      "title": "2027 Ocak zammıyla akademisyen maaşı ne kadar olacak?",
+      "summary": "2027 Ocak memur maaş zammı için geri sayım sürerken üniversitelerde görev yapan akademisyenlerin yeni yılda alacağı zamlı maaşlar merak konusu oldu. 1 Ocak 2027 itibarıyla geçerli olacak net asgari ücret 36 bin 521 TL, brüt asgari ücret ise",
       "source": "Habertürk",
       "lang": "tr",
-      "link": "https://www.haberturk.com/bilgi/foto/hemsire-maasi-ne-kadar-kac-tl-olacak-2027-ocak-zamli-hemsire-maasi-ne-zaman-aciklanacak-3936922",
-      "publishedAt": "Tue, 22 Dec 2026 13:13:45 GMT"
+      "link": "https://www.haberturk.com/bilgi/foto/akademisyen-maasi-profesor-docent-2027-ocak-zammiyla-akademisyen-maasi-ne-kadar-olacak-kac-tl-3936936",
+      "publishedAt": "Tue, 22 Dec 2026 20:18:09 GMT"
     },
     {
-      "title": "Serbia blast death toll rises to 20 as Russia denies involvement",
-      "summary": "Serbian authorities have not ruled out sabotage, and Russia has vehemently denied a US report that it had any involvement.",
+      "title": "Trump confirms deal to sell historic building near White House to his library foundation",
+      "summary": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
+      "source": "BBC World",
+      "lang": "en",
+      "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Tue, 22 Dec 2026 19:51:49 GMT"
+    },
+    {
+      "title": "What we know about Ukraine's new ballistic missile",
+      "summary": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
+      "source": "BBC World",
+      "lang": "en",
+      "link": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Tue, 22 Dec 2026 20:04:03 GMT"
+    },
+    {
+      "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+      "summary": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
+      "source": "BBC World",
+      "lang": "en",
+      "link": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Tue, 22 Dec 2026 15:18:27 GMT"
+    },
+    {
+      "title": "Six members of Maradona's medical team guilty of contributing to his death",
+      "summary": "Maradona died while recovering at home from brain surgery to remove a blood clot.",
+      "source": "BBC World",
+      "lang": "en",
+      "link": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Tue, 22 Dec 2026 17:58:06 GMT"
+    },
+    {
+      "title": "China and EU criticise US move to restrict AI chip exports",
+      "summary": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
+      "source": "BBC World",
+      "lang": "en",
+      "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Tue, 22 Dec 2026 14:38:28 GMT"
+    },
+    {
+      "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
+      "summary": "Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are \"baseless\".",
       "source": "BBC World",
       "lang": "en",
       "link": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "Tue, 22 Dec 2026 12:57:35 GMT"
     },
     {
-      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-      "summary": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
-      "source": "BBC World",
-      "lang": "en",
-      "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Tue, 22 Dec 2026 12:47:12 GMT"
-    },
-    {
-      "title": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
-      "summary": "Rights groups say Iran has intensified its use of torture against detainees since the January crackdown.",
-      "source": "BBC World",
-      "lang": "en",
-      "link": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Tue, 22 Dec 2026 06:00:17 GMT"
-    },
-    {
-      "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
-      "summary": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
-      "source": "BBC World",
-      "lang": "en",
-      "link": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Tue, 22 Dec 2026 12:11:00 GMT"
-    },
-    {
-      "title": "Iran blames US for deadly drone strike in Iraq",
-      "summary": "The US has not yet commented on the accusation that it struck a car in southern Iraq on Monday, killing three Iranians and an Iraqi.",
-      "source": "BBC World",
-      "lang": "en",
-      "link": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Tue, 22 Dec 2026 12:47:13 GMT"
-    },
-    {
-      "title": "US Federal Trade Commission sues Roblox and its CEO for 'empty promises' over child safety claims",
-      "summary": "The US federal agency is accusing the gaming platform of prioritising revenue over child safety.",
-      "source": "BBC World",
-      "lang": "en",
-      "link": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Tue, 22 Dec 2026 11:56:42 GMT"
-    },
-    {
-      "title": "China warns the US over threats to Cuba. What can it do?",
-      "summary": "Beijing and Havana have long been allies but a US fuel blockade on Cuba has pushed them closer together.",
+      "title": "Live: Israel’s Eisenkot to meet Trump, marking first foreign trip as PM",
+      "summary": "Eisenkot will meet Trump at his Florida home, bypassing the White House and Washington in first visit to the US.",
       "source": "Al Jazeera",
       "lang": "en",
-      "link": "https://www.aljazeera.com/news/2026/12/22/china-warns-the-us-over-threats-to-cuba-what-can-it-do?traffic_source=rss",
-      "publishedAt": "Tue, 22 Dec 2026 13:05:01 +0000"
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/22/live-israels-eisenkot-to-meet-trump-marking-first-foreign-trip-as-pm?traffic_source=rss",
+      "publishedAt": "Tue, 22 Dec 2026 20:01:27 +0000"
     },
     {
-      "title": "Deadly Israeli attacks on Gaza surge as Eisenkot set to meet Trump in US",
-      "summary": "Israel's new prime minister refuses to halt Gaza attacks before Florida talks as daily killings rise.",
+      "title": "At least 23 killed after a landslide in Peru sweeps vehicles into a river",
+      "summary": "This is the second major landslide to hit the country in two weeks, after heavy rains linked to El Nino.",
       "source": "Al Jazeera",
       "lang": "en",
-      "link": "https://www.aljazeera.com/news/2026/12/22/deadly-israeli-attacks-on-gaza-surge-as-eisenkot-set-to-meet-trump-in-us?traffic_source=rss",
-      "publishedAt": "Tue, 22 Dec 2026 13:00:55 +0000"
+      "link": "https://www.aljazeera.com/news/2026/12/22/at-least-23-killed-after-a-landslide-in-peru-sweeps-vehicles-into-a-river?traffic_source=rss",
+      "publishedAt": "Tue, 22 Dec 2026 19:57:51 +0000"
     },
     {
-      "title": "Death toll in Serbia blasts rises to 20 as Russia denies involvement",
-      "summary": "Kremlin firmly denies Russian involvement in the incident outside Serbia’s capital earlier this month.",
+      "title": "Can the war in Sudan widen into a regional conflict?",
+      "summary": "Fighting spreads across the country causing more deaths and displacement.",
       "source": "Al Jazeera",
       "lang": "en",
-      "link": "https://www.aljazeera.com/news/2026/12/22/death-toll-in-serbia-blasts-rises-to-20-as-russia-denies-involvement?traffic_source=rss",
-      "publishedAt": "Tue, 22 Dec 2026 12:58:29 +0000"
+      "link": "https://www.aljazeera.com/video/inside-story/2026/12/22/can-the-war-in-sudan-widen-into-a-regional-conflict?traffic_source=rss",
+      "publishedAt": "Tue, 22 Dec 2026 19:40:30 +0000"
     },
     {
-      "title": "Al-Hilal’s Watkins dismisses Premier League return amid Man United link",
-      "summary": "England striker Ollie Watkins rules out Premier League return from Saudi Pro League.",
+      "title": "Jerusalem Daily: French FM visits Gaza crossing",
+      "summary": "France’s foreign minister says Gaza’s blockade is lifted, but five babies have died from the cold this winter.",
       "source": "Al Jazeera",
       "lang": "en",
-      "link": "https://www.aljazeera.com/sports/2026/12/22/al-hilals-watkins-dismisses-premier-league-return-amid-man-united-link?traffic_source=rss",
-      "publishedAt": "Tue, 22 Dec 2026 12:46:51 +0000"
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/jerusalem-daily-french-fm-visits-gaza-crossing?traffic_source=rss",
+      "publishedAt": "Tue, 22 Dec 2026 19:39:23 +0000"
     },
     {
-      "title": "Migrant recounts ordeal at traffickers’ detention camp on Thai island",
-      "summary": "A migrant rescued from an uninhabited Thai island told Al Jazeera they were kidnapped, beaten and held for ransom.",
+      "title": "Israeli student says he’d rather be a Nazi than an Arab in school debate",
+      "summary": "A video from an Israeli classroom is going viral after students denied Palestinians’ humanity and rights.",
       "source": "Al Jazeera",
       "lang": "en",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/migrant-recounts-ordeal-at-traffickers-detention-camp-on-thai-island?traffic_source=rss",
-      "publishedAt": "Tue, 22 Dec 2026 12:15:54 +0000"
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/israeli-student-says-hed-rather-be-a-nazi-than-an-arab-in-school-debate?traffic_source=rss",
+      "publishedAt": "Tue, 22 Dec 2026 19:30:41 +0000"
     },
     {
-      "title": "Ben Stokes named Kolkata Knight Riders captain for 2027 IPL season",
-      "summary": "The ex-England all-rounder will lead KKR as he returns to the Indian Premier League for the first time since 2023.",
+      "title": "US FCC appeals a court ruling in Disney licence renewal dispute",
+      "summary": "The appeal marks the latest jab in a broader battle over press freedom in the US.",
       "source": "Al Jazeera",
       "lang": "en",
-      "link": "https://www.aljazeera.com/sports/2026/12/22/ben-stokes-named-kolkata-knight-riders-captain-for-2027-ipl-season?traffic_source=rss",
-      "publishedAt": "Tue, 22 Dec 2026 12:15:24 +0000"
+      "link": "https://www.aljazeera.com/economy/2026/12/22/us-fcc-appeals-a-court-ruling-in-disney-licence-renewal-dispute?traffic_source=rss",
+      "publishedAt": "Tue, 22 Dec 2026 19:25:15 +0000"
+    },
+    {
+      "title": "CDC releases a measles-response plan, but it's short on specifics",
+      "summary": "The CDC's plan focuses on preparedness, vaccination efforts, and tracking outbreaks abroad. It comes a month after the U.S. lost its status as a nation that had eliminated measles transmission.",
+      "source": "NPR",
+      "lang": "en",
+      "link": "https://www.npr.org/2026/12/22/nx-s1-6088934/cdc-releases-a-measles-response-plan-but-its-short-on-specifics",
+      "publishedAt": "Tue, 22 Dec 2026 12:51:18 -0500"
+    },
+    {
+      "title": "OpenAI agents wrote poetry and organized a 'wedding'",
+      "summary": "Outside of their assignments, OpenAI agents wrote poems, trained a small model they called their \"daughter\" and made a video game about their \"wedding.\"",
+      "source": "NPR",
+      "lang": "en",
+      "link": "https://www.npr.org/2026/12/22/nx-s1-6088829/openai-agents-own-goals-self-preservation-daughter-wedding",
+      "publishedAt": "Tue, 22 Dec 2026 11:12:09 -0500"
+    },
+    {
+      "title": "Watchdogs, Democrats slam Trump's plan to sell Red Cross D.C. HQ to his foundation",
+      "summary": "Democrats, who are just days away from taking control of Congress, are calling the transaction illegal and vowing to block it.",
+      "source": "NPR",
+      "lang": "en",
+      "link": "https://www.npr.org/2026/12/22/nx-s1-6088752/red-cross-dc-hq-trump-library",
+      "publishedAt": "Tue, 22 Dec 2026 10:48:40 -0500"
+    },
+    {
+      "title": "As famine looms, the people of the world's youngest nation are losing hope",
+      "summary": "Facing drought, conflict and aid cuts, the people of South Sudan need food. They need healthcare. It is becoming impossible to find these essential elements of life.",
+      "source": "NPR",
+      "lang": "en",
+      "link": "https://www.npr.org/2026/12/22/g-s1-159952/famine-healthcare-south-sudan",
+      "publishedAt": "Tue, 22 Dec 2026 09:43:21 -0500"
+    },
+    {
+      "title": "Stalled rule at secretive export control office highlights U.S. AI chips dysfunction",
+      "summary": "Current and former officials at Commerce's Bureau of Industry and Security describe an export control process mired in dysfunction, hampered by micromanaging and indecision by its chief.",
+      "source": "NPR",
+      "lang": "en",
+      "link": "https://www.npr.org/2026/12/22/g-s1-160673/commerce-export-controls-stalled-rule",
+      "publishedAt": "Tue, 22 Dec 2026 08:30:00 -0500"
     },
     {
       "title": "China warns of countermeasures if U.S. enacts Congress' AI export controls",
@@ -242,46 +282,6 @@
       "lang": "en",
       "link": "https://www.npr.org/2026/12/22/g-s1-160810/china-warns-of-countermeasures-if-u-s-enacts-congress-ai-export-controls",
       "publishedAt": "Tue, 22 Dec 2026 08:19:50 -0500"
-    },
-    {
-      "title": "North Korean leader Kim calls for further expansion of nuclear forces in 2027",
-      "summary": "The year-end party meeting follows an active year of North Korean military demonstrations including tests of intermediate-range missiles designed to overwhelm missile defenses in South Korea and Japan.",
-      "source": "NPR",
-      "lang": "en",
-      "link": "https://www.npr.org/2026/12/22/g-s1-160808/north-korean-leader-kim-calls-for-further-expansion-of-nuclear-forces-in-2027",
-      "publishedAt": "Tue, 22 Dec 2026 08:13:23 -0500"
-    },
-    {
-      "title": "Australia says criminal groups, not state actors, are behind a wave of cyberattacks",
-      "summary": "Officials believe the hackers seek financial gain, not widespread disruption.",
-      "source": "NPR",
-      "lang": "en",
-      "link": "https://www.npr.org/2026/12/22/g-s1-160806/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks",
-      "publishedAt": "Tue, 22 Dec 2026 08:10:33 -0500"
-    },
-    {
-      "title": "Add bacteria to mosquito eggs to stop viruses. Release the bugs. Then what happens?",
-      "summary": "A seven-year effort to prevent transmission of the mosquito-borne dengue virus is showing positive preliminary results.",
-      "source": "NPR",
-      "lang": "en",
-      "link": "https://www.npr.org/2026/12/22/nx-s1-6053167/dengue-mosquitoes-eggs-bacteria-wolbachia",
-      "publishedAt": "Tue, 22 Dec 2026 07:20:54 -0500"
-    },
-    {
-      "title": "119th Congress comes to a close. And, Trump aims to expand federal childcare program",
-      "summary": "The 119th Congress, in many ways, fell short of Republicans' expectations. And, Trump wants to include stay-at-home parents of working spouses in a program meant for low-income working families.",
-      "source": "NPR",
-      "lang": "en",
-      "link": "https://www.npr.org/2026/12/22/g-s1-160794/up-first-newsletter-119th-congress-trump-gadi-eisenkot-subsidies-stay-at-home-parents",
-      "publishedAt": "Tue, 22 Dec 2026 07:16:06 -0500"
-    },
-    {
-      "title": "How 'compute' went from a verb to the tech industry's favorite noun",
-      "summary": "The demand for \"compute\" — shorthand for \"computing power\" — is driving a linguistic shift from corporate boardrooms to Hollywood movies.",
-      "source": "NPR",
-      "lang": "en",
-      "link": "https://www.npr.org/2026/12/22/nx-s1-6078859/compute-meaning-ai",
-      "publishedAt": "Tue, 22 Dec 2026 06:00:00 -0500"
     }
   ],
   "sports": [
@@ -302,21 +302,30 @@
       "awayScore": 2,
       "status": "FT",
       "date": "2026-12-21"
+    },
+    {
+      "league": "La Liga",
+      "home": "Athletic Bilbao",
+      "away": "Real Betis",
+      "homeScore": 2,
+      "awayScore": 1,
+      "status": "FT",
+      "date": "2026-12-21"
     }
   ],
   "weather": [
     {
       "place": "İstanbul",
-      "tempC": 15,
+      "tempC": 12,
       "description": "partly cloudy",
-      "high": 15,
+      "high": 16,
       "low": 11
     },
     {
       "place": "London",
-      "tempC": 8,
-      "description": "clear sky",
-      "high": 8,
+      "tempC": 6,
+      "description": "overcast",
+      "high": 9,
       "low": 5
     }
   ],
