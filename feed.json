@@ -1,13 +1,29 @@
 {
-  "updated": "2026-12-25T09:51:37.549Z",
+  "updated": "2026-12-25T18:17:26.710Z",
   "news": [
     {
-      "title": "İmamoğlu'nun diploma davasında savunmasını sundu: '19 yaşındaki Ekrem'i suçlamak için kumpas kuruldu'",
+      "title": "Çin: ABD'nin yeni çip yasası küresel ekonomide kaosa yol açabilir",
+      "summary": "Çin, ABD'nin çip ihracatına yönelik yeni kısıtlamalarının yasalaşması halinde \"uluslararası tedarik zincirlerinde büyük çaplı aksamalara ve kaosa\" yol açacağı uyarısında bulundu. Trump yeni yasaların büyük çaplı bir ticaret savaşına sebep o",
+      "source": "BBC Türkçe",
+      "lang": "tr",
+      "link": "https://www.bbc.com/turkce/articles/cmn44xxqz5p9o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Fri, 25 Dec 2026 15:52:37 GMT"
+    },
+    {
+      "title": "Özgür Özel ziyareti sonrasında Mansur Yavaş: 'Parti değişikliği söz konusu değil'",
+      "summary": "Ankara Büyükşehir Belediye Başkanı Mansur Yavaş, kendisi gibi CHP'den istifa ederek yoluna bağımsız devam eden beş ilçe belediye başkanıyla birlikte Yeni Parti Genel Merkezi'nde Genel Başkan Özgür Özel'i ziyaret etti. Yavaş, görüşme sonrası",
+      "source": "BBC Türkçe",
+      "lang": "tr",
+      "link": "https://www.bbc.com/turkce/articles/cqm22e840pdxo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Fri, 25 Dec 2026 13:37:35 GMT"
+    },
+    {
+      "title": "İki duruşmada hakim karşısına çıkan İmamoğlu savunmasında neler söyledi?",
       "summary": "Görevden uzaklaştırılan İstanbul Büyükşehir Belediye (İBB) Başkanı ve cumhurbaşkanı adayı Ekrem İmamoğlu, bugün Silivri'de iki ayrı davada hakim karşısına çıkıyor. İmamoğlu'nun \"resmi belgede sahtecilik\" suçlamasıyla yargılandığı diploma da",
       "source": "BBC Türkçe",
       "lang": "tr",
       "link": "https://www.bbc.com/turkce/articles/c83vvldve99po?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Fri, 25 Dec 2026 09:47:53 GMT"
+      "publishedAt": "Fri, 25 Dec 2026 15:56:52 GMT"
     },
     {
       "title": "Brezilya futbol takımının 71 ölümle sonuçlanan uçak kazasından 6 kişi nasıl sağ çıktı?",
@@ -18,134 +34,118 @@
       "publishedAt": "Fri, 25 Dec 2026 06:39:54 GMT"
     },
     {
-      "title": "Yapay zeka çağında öğrenciler için adil sınav mümkün mü, neler yapılabilir?",
-      "summary": "Yapay zeka giderek daha yetenekli hale gelirken eğitim kurumları da buna uyum sağlamak zorunda kalıyor. Bazıları yapay zeka kullanımını tespit etmek için daha fazla çaba harcarken, diğerleri bu teknolojiyi benimsemeye yöneliyor.",
+      "title": "Lordlar Kamarası: İngiltere hükümetinin kaldırmak istediği 700 yıllık kurumun kökenleri",
+      "summary": "Bir devrimden sağ çıktı, üyeliği miras yoluyla devralan aristokratların ayrılışına tanıklık etti. Şimdi ise demokrasilerde yasaları kimin yapması gerektiği sorusu, Lordlar Kamarası'nı bir kez daha zorluyor.",
       "source": "BBC Türkçe",
       "lang": "tr",
-      "link": "https://www.bbc.com/turkce/articles/cmg44yvg6gv7o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Fri, 25 Dec 2026 06:56:21 GMT"
+      "link": "https://www.bbc.com/turkce/articles/cqjddnkd4245o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Fri, 25 Dec 2026 14:37:09 GMT"
     },
     {
-      "title": "Okul kahramanından yılan avcısına: Dev pitonları elleriyle yakalayan adam",
-      "summary": "Doğaya tutkuyla bağlı yalnız bir çocuktan sosyal medya fenomeni haline gelen Gongo, istemeden de olsa Porto Riko'nun gayri resmi yılan avcısı oldu.",
+      "title": "Dünyanın sarsılmaz görünen güçleri neden sanıldığından daha kırılgan olabilir?",
+      "summary": "BBC Dünya Haberleri Editörü John Simpson, 60 yıllık meslek hayatındaki tanıklıklarından yola çıkarak dünyanın en güçlü siyasi sistemlerinin neden sanıldığından daha kırılgan olabileceğini anlatıyor",
       "source": "BBC Türkçe",
       "lang": "tr",
-      "link": "https://www.bbc.com/turkce/articles/cv1jjrn0d03go?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Fri, 25 Dec 2026 07:03:57 GMT"
+      "link": "https://www.bbc.com/turkce/articles/cqkggr4w08jxo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Fri, 25 Dec 2026 00:46:12 GMT"
     },
     {
-      "title": "2026'da iklim ve doğa alanında umut veren 10 gelişme",
-      "summary": "Bu yıl iklim değişikliğinin etkileri diğer yıllara kıyasla çok daha fazla hissedildi ancak bazı somut olumlu değişiklikler de yaşandı. Gezegenimizin karşı karşıya olduğu bu krize sessizce çözüm getiren, iklim ve doğa alanındaki 10 çığır açı",
-      "source": "BBC Türkçe",
-      "lang": "tr",
-      "link": "https://www.bbc.com/turkce/articles/cmd77n2p7973o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Fri, 25 Dec 2026 07:54:51 GMT"
-    },
-    {
-      "title": "Hollanda'da Meta'nın akıllı gözlüklerine satış yasağı",
-      "summary": "Hollanda'da mahkeme, Meta'nın kameralı akıllı gözlüklerinin mahremiyeti korumaya yönelik yeterli önlemler alınmadan satışa sunulduğuna hükmetti ve ülke genelinde gözlüklerin satışı yasaklandı",
-      "source": "BBC Türkçe",
-      "lang": "tr",
-      "link": "https://www.bbc.com/turkce/articles/c3j44v0p2gyjo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Thu, 24 Dec 2026 21:06:35 GMT"
-    },
-    {
-      "title": "Aksaray'da Özge Koca'nın şüpheli ölümüne bir tutuklama",
-      "summary": "Aksaray'da 18 yaşındaki Özge Koca, beşinci kattan düşerek yaşamını yitirdi. Olayla ilgili olarak gözaltına alınan Ekrem Ayalp isimli şüpheli tutuklandı.",
+      "title": "On Numara sonuçları sorgulama 2026: Büyük ikramiye çıktı mı? 28 Ağustos 2026 MPİ On Numara bilet sorgulama ekranı ve kazanan numaralar",
+      "summary": "Şans oyunları tutkunlarının heyecanla beklediği On Numara çekiliş sonuçları belli oldu. Kazandıran şanslı numaralar ve ikramiye dağılımı açıklanırken, Milli Piyango İdaresi (MPİ) bilet sorgulama ekranı üzerinden hızlıca sonuçları öğrenebili",
       "source": "NTV",
       "lang": "tr",
-      "publishedAt": "2026-12-25T11:50:47+03:00"
+      "publishedAt": "2026-12-25T20:31:41+03:00"
     },
     {
-      "title": "Bakan Gürlek'ten Ekrem İmamoğlu'nun Belçika'dan aldığı diplomayla ilgili açıklama",
-      "summary": "Adalet Bakanı Akın Gürlek, Ekrem İmamoğlu'nun Belçika'dan aldığı diplomayla ilgili olarak, \"Bu diplomayı sana neyin karşılığında verdiler?\" dedi.",
+      "title": "Cumhurbaşkanı Erdoğan, BM genel Sekreteri Guterres ile görüştü",
+      "summary": "Cumhurbaşkanı Erdoğan, Birleşmiş Milletler Genel Sekreteri Antonio Guterres ile telefonda görüştü.",
       "source": "NTV",
       "lang": "tr",
-      "publishedAt": "2026-12-25T10:48:01+03:00"
+      "publishedAt": "2026-12-25T20:09:02+03:00"
     },
     {
-      "title": "KAAN P1'in yeni görüntüleri yayınlandı",
-      "summary": "Türkiye'nin gökyüzündeki yeni gücü KAAN tarihi bir uçuş gerçekleştirdi. 5. nesil milli muharip uçağın P1 prototipinin ilk uçuşundan yeni görüntüler yayımlandı.",
+      "title": "Son dakika Kırklareli'de deprem mi oldu? Az önce deprem Kırklareli'de nerede oldu? Kırklareli deprem Kandilli ve AFAD son depremler listesi 25 Aralık 2026",
+      "summary": "Son dakika Kırklareli deprem haberleri.. Kırklareli'de deprem mi oldu? Az önce deprem Kırklareli'de nerede oldu? Kırklareli Kandilli ve AFAD son depremler.. 25 Aralık 2026 Kırklareli deprem son dakika haberleri haberin detayında... Artçı de",
       "source": "NTV",
       "lang": "tr",
-      "publishedAt": "2026-12-25T10:40:27+03:00"
+      "publishedAt": "2026-12-25T19:20:00+03:00"
     },
     {
-      "title": "İstanbul'da sosyal medya tuzağı: Bir şişe içkiye 90 bin lira hesap çıkardılar",
-      "summary": "Sosyal medyada tanıştıkları erkekleri, eğlence mekanlarında tehditle yüksek miktarda hesap ödemeye zorladıkları öne sürülen yedi şüpheli gözaltına alındı.",
+      "title": "Kargo üzerinden kaçak sevkiyatta 12 kişi tutuklandı. 727 milyon lira işlem hacmi tespit edildi",
+      "summary": "İstanbul merkezli 4 ilde kargo şirketleri üzerinden kaçak ürün sevkiyatı yapıldığı iddiasıyla başlatılan operasyonda 12 şüpheli tutuklandı.",
       "source": "NTV",
       "lang": "tr",
-      "publishedAt": "2026-12-25T10:25:18+03:00"
+      "publishedAt": "2026-12-25T19:19:50+03:00"
     },
     {
-      "title": "Konya'da çöken binanın müteahhidi: Bina şans eseri ayakta duruyordu",
-      "summary": "Konya'da üç kişinin öldüğü binanın güçlendirme çalışmasını yapan müteahhit, yapının şans eseri ayakta durduğunu söyledi.",
+      "title": "İstanbul'da trafik yoğunluğu yüzde 89'a çıktı",
+      "summary": "İstanbul'da haftanın son iş günü akşam saatlerinde trafik yoğunluğu yüzde 89'a kadar yükseldi.",
       "source": "NTV",
       "lang": "tr",
-      "publishedAt": "2026-12-25T12:41:26+03:00"
+      "publishedAt": "2026-12-25T19:05:25+03:00"
     },
     {
-      "title": "İBB'ye kripto para operasyonunda yeni gelişme",
-      "summary": "İstanbul Büyükşehir Belediyesi'ne yönelik kripto para soruşturmasının ikinci dalga operasyonunda gözaltına alınan 27 şüpheli adliyeye sevk edildi.",
+      "title": "Özge'nin sır ölümünde son telefon ortaya çıktı: \"Abla beni kurtar\"",
+      "summary": "Aksaray'da beşinci kattan düşerek yaşamını yitiren Özge Koca'nın olaydan kısa bir süre önce ablasını arayarak yardım istediği ortaya çıktı.",
       "source": "NTV",
       "lang": "tr",
-      "publishedAt": "2026-12-25T09:41:31+03:00"
+      "publishedAt": "2026-12-25T16:04:43+03:00"
     },
     {
-      "title": "Latin Amerika’dan Tekinsiz Öyküler, İş Kültür’de",
-      "summary": "Türkiye İş Bankası Kültür Yayınları, Latin Amerika’dan Tekinsiz Öyküler adlı derlemesiyle, zengin kültürel mirası, çok katmanlı tarihi ve edebi yenilikçiliğiyle öne çıkan Latin Amerika’ya bir yolculuk sunuyor",
+      "title": "Özgür Özel'den KAAN ekibine teşekkür",
+      "summary": "Yeni Parti Genel Başkanı Özgür Özel, milli muharip uçak KAAN'ın P1 prototipinin ilk uçuşunu gerçekleştirmesi dolayısıyla TUSAŞ Genel Müdürü Mehmet Demiroğlu'nu telefonla arayarak tebrik etti",
       "source": "Habertürk",
       "lang": "tr",
-      "link": "https://www.haberturk.com/kultur-sanat/latin-amerikadan-tekinsiz-oykuler-is-kulturde-3798848",
-      "publishedAt": "Fri, 25 Dec 2026 09:44:53 GMT"
+      "link": "https://www.haberturk.com/gundem/ozgur-ozel-kaan-in-ilk-prototip-ucusu-dolayisiyla-mehmet-demiroglu-nu-kutladi-3937895",
+      "publishedAt": "Fri, 25 Dec 2026 18:04:57 GMT"
     },
     {
-      "title": "TEKNOFEST Takımları ABD’deki Model Uydu Yarışmasına Damga Vurdu",
-      "summary": "ABD’de gerçekleştirilen uluslararası CanSat Model Uydu Tasarım ve Fırlatma Yarışması’nda TEKNOFEST takımları önemli dereceler elde etti. Gazi Üniversitesi’nden Apastron takımı yarışmayı ikinci sırada tamamlarken, Çankaya Üniversitesi’nden C",
+      "title": "Araçla çarparak yaraladığı eski eşini bıçakla öldürdü!",
+      "summary": "Mardin'de eski koca dehşeti! Hafif ticari araçla eski eşini ve eski eşinin kardeşini çarparak yaralayan cani eski koca, araçtan inerek yaralı eşini bıçak darbeleriyle öldürdü",
       "source": "Habertürk",
       "lang": "tr",
-      "link": "https://www.haberturk.com/teknofest-takimlari-abddeki-model-uydu-yarismasina-damga-vurdu-3798847-teknoloji",
-      "publishedAt": "Fri, 25 Dec 2026 09:44:48 GMT"
+      "link": "https://www.haberturk.com/gundem/mardin-de-eski-koca-dehseti-aracla-carparak-yaraladigi-eski-esini-bicakla-oldurdu-3937892",
+      "publishedAt": "Fri, 25 Dec 2026 18:01:07 GMT"
     },
     {
-      "title": "Samos Adası'nda dikkat çeken anlar!",
-      "summary": "Samos Adası’nda bir göçmen botu, göçmenleri indirip hızla ikinci sefere döndü.",
+      "title": "Eren Bülbül'e hakarete tutuklama",
+      "summary": "Trabzon'da 2017 yılında terör örgütü PKK mensuplarının saldırısında şehit olan Eren Bülbül'ün hatırasına ve annesine yönelik hakaret içerikli paylaşımlar yapan şüpheli, İstanbul'da tutuklandı",
       "source": "Habertürk",
       "lang": "tr",
-      "link": "https://www.haberturk.com/samos-adasi-nda-dikkat-ceken-anlar-gocmenleri-indirip-gitti-3798846",
-      "publishedAt": "Fri, 25 Dec 2026 09:44:44 GMT"
+      "link": "https://www.haberturk.com/gundem/eren-bulbul-ve-annesine-hakaret-icerikli-paylasim-yapan-supheli-tutuklandi-3937894",
+      "publishedAt": "Fri, 25 Dec 2026 17:59:18 GMT"
     },
     {
-      "title": "Galatasaray HDI Sigorta, Can Koç'u açıkladı!",
-      "summary": "Galatasaray Erkek Voleybol Takımı, Can Koç'u 2 yıllığına renklerine bağladığını açıkladı.",
+      "title": "Merih Demiral'dan F.Bahçe açıklaması!",
+      "summary": "Suudi Arabistan ekibi Al Ahli'de forma giyen milli futbolcu Merih Demiral, HT Spor'a verdiği özel röportajda dikkat çeken açıklamalarda bulundu. Türkiye kariyerinden bahseden başarılı savunma oyuncusu, Fenerbahçe'ye kiralık olarak gitme iht",
       "source": "Habertürk",
       "lang": "tr",
-      "link": "https://www.haberturk.com/galatasaray-hdi-sigorta-can-koc-u-acikladi-3798845-spor",
-      "publishedAt": "Fri, 25 Dec 2026 09:44:39 GMT"
+      "link": "https://www.haberturk.com/spor/merih-demiral-dan-ht-spor-a-ozel-aciklamalar-fenerbahce-milli-takim-al-ahli-3937893",
+      "publishedAt": "Fri, 25 Dec 2026 17:48:18 GMT"
     },
     {
-      "title": "Kamu işçisinin gözü zam teklifinde",
-      "summary": "Kamuda çalışan yaklaşık 600 bin işçinin toplu iş sözleşmesi görüşmelerinde bugün yeni bir aşamaya geçilecek. İşveren tarafı işçi sendikalarına ilk teklifini açıklayacak. İşçi sendikaları teklifi beğenmezse eylem takvimi belirleyecek. Sendik",
+      "title": "Altının yönü belli oldu!",
+      "summary": "Altın fiyatları 25 Aralık 2026 Cuma günü yatırımcılar ve altın alım satımı yapacak vatandaşlar tarafından yakından takip ediliyor. Gram altın, çeyrek altın, yarım altın ve Cumhuriyet altınının güncel alış satış fiyatlarında son durum araştı",
       "source": "Habertürk",
       "lang": "tr",
-      "link": "https://www.haberturk.com/isverenin-kamu-iscisine-ilk-zam-teklifi-belli-olacak-3798844-ekonomi",
-      "publishedAt": "Fri, 25 Dec 2026 09:44:33 GMT"
+      "link": "https://www.haberturk.com/bilgi/foto/canli-altin-fiyatlari-25-aralik-2026-gram-altin-ceyrek-altin-yarim-altin-ve-cumhuriyet-altini-bugun-ne-kadar-3937682",
+      "publishedAt": "Fri, 25 Dec 2026 17:28:15 GMT"
     },
     {
-      "title": "\"Aradığını bulamayan...\"",
-      "summary": "Oyuncu Nesrin Cavadzade, yeni tatil pozlarını paylaştı. Cavadzade, yayımladığı renkli karelerden birine; \"Aradığını bulamayan\" notunu düştü",
+      "title": "Cumhurbaşkanı Erdoğan'dan Guterres'e teşekkür!",
+      "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, Birleşmiş Milletler Genel Sekreteri Antonio Guterres ile gerçekleştirdiği telefon görüşmesinde Gazze ve Sudan başta olmak üzere küresel insani krizlerin çözümü için çabaların süreceğini ifade etti. İletiş",
       "source": "Habertürk",
       "lang": "tr",
-      "link": "https://www.haberturk.com/magazin/nesrin-cavadzade-aradigini-bulamayan-3798843",
-      "publishedAt": "Fri, 25 Dec 2026 09:44:30 GMT"
+      "link": "https://www.haberturk.com/gundem/son-dakika-cumhurbaskani-erdogan-dan-guterres-e-tesekkur-3937891",
+      "publishedAt": "Fri, 25 Dec 2026 17:27:54 GMT"
     },
     {
-      "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
-      "summary": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.",
+      "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
+      "summary": "Both sides accused each other of violations but neither reported major strikes on the second of three short ceasefires.",
       "source": "BBC World",
       "lang": "en",
       "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Fri, 25 Dec 2026 09:02:53 GMT"
+      "publishedAt": "Fri, 25 Dec 2026 13:03:48 GMT"
     },
     {
       "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
@@ -156,20 +156,28 @@
       "publishedAt": "Thu, 24 Dec 2026 20:56:02 GMT"
     },
     {
-      "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
-      "summary": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
+      "title": "China warns of global economic chaos over US chip law",
+      "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
       "source": "BBC World",
       "lang": "en",
-      "link": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Fri, 25 Dec 2026 01:21:15 GMT"
+      "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Fri, 25 Dec 2026 14:01:20 GMT"
     },
     {
-      "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
-      "summary": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.",
+      "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+      "summary": "The northeast has been hardest hit, and more than 1,800 flights are delayed and 360 others cancelled so far.",
       "source": "BBC World",
       "lang": "en",
-      "link": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Thu, 24 Dec 2026 15:31:12 GMT"
+      "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Fri, 25 Dec 2026 17:30:13 GMT"
+    },
+    {
+      "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+      "summary": "The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless.",
+      "source": "BBC World",
+      "lang": "en",
+      "link": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Fri, 25 Dec 2026 16:09:00 GMT"
     },
     {
       "title": "Demand for cash jumps in Canada after cyber-attack warning",
@@ -180,60 +188,92 @@
       "publishedAt": "Thu, 24 Dec 2026 19:16:27 GMT"
     },
     {
-      "title": "Belgium's king uses Christmas message to call for end to political crisis",
-      "summary": "King Philippe accuses \"partisan interests\" of prevailing over \"the common good\" in his speech following the resignation of the prime minister.",
-      "source": "BBC World",
-      "lang": "en",
-      "link": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Thu, 24 Dec 2026 16:58:08 GMT"
-    },
-    {
-      "title": "Syrians celebrate Christmas amid instability",
-      "summary": "Christian Syrians celebrate Christmas in Damascus, hoping for peace and stability",
+      "title": "Stampede at Nigeria Christmas charity event kills 19",
+      "summary": "Amnesty Nigeria calls for investigation into deadly charity stampede amid growing poverty and food insecurity.",
       "source": "Al Jazeera",
       "lang": "en",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/syrians-celebrate-christmas-amid-instability?traffic_source=rss",
-      "publishedAt": "Fri, 25 Dec 2026 09:00:52 +0000"
+      "link": "https://www.aljazeera.com/news/2026/12/25/stampede-at-nigeria-christmas-charity-event-kills-19?traffic_source=rss",
+      "publishedAt": "Fri, 25 Dec 2026 17:57:12 +0000"
     },
     {
-      "title": "Trump set to sign bill seeking AI chip curbs on China: What we know",
-      "summary": "The US president says he will sign into law a sweeping overhaul of export controls prompted by the Nvidia scandal.",
+      "title": "Air attack kills two at Yemen fuel port",
+      "summary": "Saudi-led coalition says it destroyed a Houthi drone bound for Riyadh as thousands of families flee fighting in Taiz.",
       "source": "Al Jazeera",
       "lang": "en",
-      "link": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know?traffic_source=rss",
-      "publishedAt": "Fri, 25 Dec 2026 08:54:51 +0000"
+      "link": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port?traffic_source=rss",
+      "publishedAt": "Fri, 25 Dec 2026 17:51:58 +0000"
     },
     {
-      "title": "Pope Leo XIV calls for peace around the world at Christmas mass",
-      "summary": "Pope Leo XIV delivered a message of hope and peace during Christmas Eve Mass",
+      "title": "Suspected AI hack compromises data of 860,000 travellers to South Korea",
+      "summary": "Authorities investigate large data breach affecting names, birth dates, and passport details of travellers.",
       "source": "Al Jazeera",
       "lang": "en",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pope-leo-xiv-calls-for-peace-around-the-world-at-christmas-mass?traffic_source=rss",
-      "publishedAt": "Fri, 25 Dec 2026 08:49:21 +0000"
+      "link": "https://www.aljazeera.com/news/2026/12/25/suspected-ai-hack-compromises-data-of-860000-travellers-to-south-korea?traffic_source=rss",
+      "publishedAt": "Fri, 25 Dec 2026 16:09:27 +0000"
     },
     {
-      "title": "A Christmas of grief for Venezuela families six months after earthquake",
-      "summary": "Six months after deadly earthquakes, Venezuelan families returned to the ruins on Christmas Eve to remember loved ones.",
+      "title": "Europe’s far right says it is saving Christmas; but from whom?",
+      "summary": "From carols to nativity scenes, Christian symbols are being turned into a political badge, analysts say.",
       "source": "Al Jazeera",
       "lang": "en",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/a-christmas-of-grief-for-venezuela-families-six-months-after-earthquake?traffic_source=rss",
-      "publishedAt": "Fri, 25 Dec 2026 08:46:24 +0000"
+      "link": "https://www.aljazeera.com/news-analysis/2026/12/25/europes-far-right-says-it-is-saving-christmas-but-from-whom?traffic_source=rss",
+      "publishedAt": "Fri, 25 Dec 2026 15:11:51 +0000"
     },
     {
-      "title": "In Argentina and beyond, IMF surcharges are undermining democracy",
-      "summary": "The IMF’s punitive lending fees deepen austerity, harm public services and fuel repression in indebted countries.",
+      "title": "Finland says it likely shot down an armed Russian cruise missile",
+      "summary": "Finland summons Russia’s ambassador as its president says there is no evidence the country was deliberately targeted.",
       "source": "Al Jazeera",
       "lang": "en",
-      "link": "https://www.aljazeera.com/opinions/2026/12/25/in-argentina-and-beyond-imf-surcharges-are-undermining-democracy?traffic_source=rss",
-      "publishedAt": "Fri, 25 Dec 2026 08:15:01 +0000"
+      "link": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss",
+      "publishedAt": "Fri, 25 Dec 2026 15:10:00 +0000"
     },
     {
-      "title": "Christmas is becoming a luxury for too many Africans",
-      "summary": "Despite economic growth, African families are struggling to put food on the table and reunite with loved ones.",
+      "title": "Supply chain ‘chaos’: China warns US against signing export bill",
+      "summary": "Beijing says the US export control bill risks creating chaos in international industrial and supply chains.",
       "source": "Al Jazeera",
       "lang": "en",
-      "link": "https://www.aljazeera.com/opinions/2026/12/25/christmas-is-becoming-a-luxury-for-too-many-africans?traffic_source=rss",
-      "publishedAt": "Fri, 25 Dec 2026 08:06:18 +0000"
+      "link": "https://www.aljazeera.com/economy/2026/12/25/supply-chain-chaos-china-warns-us-against-signing-export-bill?traffic_source=rss",
+      "publishedAt": "Fri, 25 Dec 2026 15:02:20 +0000"
+    },
+    {
+      "title": "Gravity isn't enough. The spotted lanternfly's waste disposal system needs a catapult",
+      "summary": "New research uncovers spotted lanternflies' innovative solution to expelling its sticky waste.",
+      "source": "NPR",
+      "lang": "en",
+      "link": "https://www.npr.org/2026/12/25/nx-s1-6081562/gravity-isnt-enough-the-spotted-lanternflys-waste-disposal-system-needs-a-catapult",
+      "publishedAt": "Fri, 25 Dec 2026 12:33:44 -0500"
+    },
+    {
+      "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
+      "summary": "Pope Leo XIV called for an awakening of the world's conscience in his traditional Christmas Day message, lamenting \"the darkness and cold\" suffered by children in Ukraine, Gaza and Sudan.",
+      "source": "NPR",
+      "lang": "en",
+      "link": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message",
+      "publishedAt": "Fri, 25 Dec 2026 07:21:37 -0500"
+    },
+    {
+      "title": "How AI companies can avoid paying their fair share",
+      "summary": "The AI industry is in a unique position to avoid paying their fair share in U.S. taxes. A new paper outlines nine ways companies can leverage the tax system to their advantage.",
+      "source": "NPR",
+      "lang": "en",
+      "link": "https://www.npr.org/sections/planet-money/2026/12/25/nx-s1-6090043/how-ai-companies-can-avoid-paying-their-fair-share",
+      "publishedAt": "Fri, 25 Dec 2026 07:00:00 -0500"
+    },
+    {
+      "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
+      "summary": "President Trump said that he will sign legislation that would restrict China's access to computing chips but will also use presidential discretion as allowed by the bill to decide which chips to sell.",
+      "source": "NPR",
+      "lang": "en",
+      "link": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
+      "publishedAt": "Fri, 25 Dec 2026 05:56:42 -0500"
+    },
+    {
+      "title": "How 'love thy neighbor' became a political rallying cry",
+      "summary": "The message is known as Jesus' \"greatest commandment,\" in which he tells Christians to \"love your neighbor as yourself.\" In 2026, the idea of loving one's neighbor became intertwined with political messages as well.",
+      "source": "NPR",
+      "lang": "en",
+      "link": "https://www.npr.org/2026/12/25/nx-s1-6085670/how-love-thy-neighbor-became-a-political-rallying-cry",
+      "publishedAt": "Fri, 25 Dec 2026 05:00:00 -0500"
     },
     {
       "title": "Morning news brief",
@@ -242,61 +282,21 @@
       "lang": "en",
       "link": "https://www.npr.org/2026/12/25/nx-s1-6081712/morning-news-brief",
       "publishedAt": "Fri, 25 Dec 2026 04:47:36 -0500"
-    },
-    {
-      "title": "California encourages Colorado River states to follow its lead",
-      "summary": "California says it can cover a huge water deficit for the seven states squabbling over the Colorado River – at least for a couple of years. Can its long-term strategy work upstream?",
-      "source": "NPR",
-      "lang": "en",
-      "link": "https://www.npr.org/2026/12/25/nx-s1-6081527/california-says-it-can-help-colorado-river-crisis",
-      "publishedAt": "Fri, 25 Dec 2026 00:01:00 -0500"
-    },
-    {
-      "title": "Greetings from Nairobi's Machakos 'airport,' a hub for holiday travel",
-      "summary": "In Nairobi, holiday travel revolves around the organized chaos of Machakos Country Bus Station. There are no planes here, but the station is so busy that it is nicknamed the Machakos \"airport.\"",
-      "source": "NPR",
-      "lang": "en",
-      "link": "https://www.npr.org/2026/12/24/g-s1-161067/nairobi-kenya-machakos-country-bus-station-airport-holiday-travel",
-      "publishedAt": "Thu, 24 Dec 2026 16:27:24 -0500"
-    },
-    {
-      "title": "Small fixes helping cities like New York recover faster from heavy rains and floods",
-      "summary": "Expanding sewer capacity is costly and time consuming. But smaller fixes, like raised steps at subway entrances, sidewalk rain gardens and a rake in the right hands can make a difference.",
-      "source": "NPR",
-      "lang": "en",
-      "link": "https://www.npr.org/2026/12/24/g-s1-160976/small-fixes-helping-cities-like-new-york-recover-faster-from-heavy-rains-and-floods",
-      "publishedAt": "Thu, 24 Dec 2026 14:39:49 -0500"
-    },
-    {
-      "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
-      "summary": "Russia and Ukraine have accused each other of violating a two-day Christmas ceasefire. It is the first of three 48-hour holiday pauses planned, with others set for New Year's and Orthodox Christmas.",
-      "source": "NPR",
-      "lang": "en",
-      "link": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
-      "publishedAt": "Thu, 24 Dec 2026 09:40:34 -0500"
-    },
-    {
-      "title": "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia",
-      "summary": "Thousands of flights have been delayed after a powerful winter storm arrived on the East Coast. And, the temporary ceasefire between Ukraine and Russia comes a day after Russia launched deadly attacks.",
-      "source": "NPR",
-      "lang": "en",
-      "link": "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires",
-      "publishedAt": "Thu, 24 Dec 2026 06:30:18 -0500"
     }
   ],
   "sports": [],
   "weather": [
     {
       "place": "İstanbul",
-      "tempC": 10,
-      "description": "light rain",
+      "tempC": 9,
+      "description": "overcast",
       "high": 10,
-      "low": 9
+      "low": 8
     },
     {
       "place": "London",
       "tempC": 13,
-      "description": "partly cloudy",
+      "description": "mainly clear",
       "high": 14,
       "low": 12
     }
