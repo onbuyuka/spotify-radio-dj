@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T21:21:26.708Z",
+  "updated": "2026-12-27T04:11:09.955Z",
   "news": [
     {
       "title": "Sırbistan'da cumhurbaşkanlığı yarışı",
@@ -50,11 +50,39 @@
       "publishedAt": "Sat, 26 Dec 2026 08:09:27 GMT"
     },
     {
+      "title": "Pastanede dedektörle altın aradı",
+      "summary": "Bartın'da satışa sunduğu yılbaşı pastalarından bazılarına gram altın koyduğunu duyuran pastaneye giden bir kişinin elinde metal dedektörüyle yaptığı arama kameraya yansıdı.",
+      "source": "NTV",
+      "lang": "tr",
+      "publishedAt": "2026-12-27T05:08:29+03:00"
+    },
+    {
+      "title": "Pastanede dedektörle altın aradı",
+      "summary": "Bartın'da satışa sunduğu yılbaşı pastalarından bazılarına gram altın koyduğunu duyuran pastaneye giden bir kişinin elinde dedektörle yaptığı arama kameraya yansıdı.",
+      "source": "NTV",
+      "lang": "tr",
+      "publishedAt": "2026-12-27T05:09:02+03:00"
+    },
+    {
+      "title": "Eski çalışandan fabrikaya silahlı saldırı. 1 ölü, 1 yaralı",
+      "summary": "Diyarbakır'da Ferhat P. isimli kişi, eski çalışanı olduğu fabrikanın sahiplerine silahlı saldırı düzenledi. Veysi C. yaralandı, kardeşi Remziye C. yaşamını yitirdi.",
+      "source": "NTV",
+      "lang": "tr",
+      "publishedAt": "2026-12-27T03:04:18+03:00"
+    },
+    {
+      "title": "Pendik'te binada patlama. Molozların altında kalan 4 kişi yaralandı",
+      "summary": "İstanbul Pendik'te 5 katlı binanın giriş katında henüz belirlenemeyen bir nedenle meydana gelen patlamada kısmi göçük oluştu. Molozların altında kalarak yaralanan 4 kişiden 1'inin durumu ağır.",
+      "source": "NTV",
+      "lang": "tr",
+      "publishedAt": "2026-12-27T04:15:31+03:00"
+    },
+    {
       "title": "Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler 27 Aralık 2026",
       "summary": "Son depremler...Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler.. 27 Aralık 2026 deprem son dakika haberleri haberin detayında...Artçı deprem mi oldu? Son deprem büyüklüğü ne kadar?",
       "source": "NTV",
       "lang": "tr",
-      "publishedAt": "2026-12-27T00:00:00+03:00"
+      "publishedAt": "2026-12-27T07:00:00+03:00"
     },
     {
       "title": "Denize düşen bebeğin peşine buz gibi suya atladı",
@@ -64,80 +92,68 @@
       "publishedAt": "2026-12-26T23:35:37+03:00"
     },
     {
-      "title": "Sayısal Loto sonuçları açıklandı: Dev ikramiye sahibini buldu mu? 24 Ağustos 2026 MPİ Çılgın Sayısal Loto bilet sorgulama ekranı",
-      "summary": "Milyonların hayalini süsleyen Çılgın Sayısal Loto çekilişi tamamlandı. Büyük ikramiye miktarının katlanarak büyüdüğü çekilişte şanslı rakamlar belli oldu. Biletinizi sorgulamak ve kazanan numaraları görmek için Milli Piyango İdaresi (MPİ) ü",
-      "source": "NTV",
-      "lang": "tr",
-      "publishedAt": "2026-12-26T21:42:54+03:00"
-    },
-    {
-      "title": "Bolu’da ATV kazası. MHP MYK yedek üyesi hayatını kaybetti",
-      "summary": "Bolu'nun Mudurnu ilçesinde meydana gelen ATV kazasında MHP MYK yedek üyesi Mesut Gönül hayatını kaybetti, 1 kişi yaralandı.",
-      "source": "NTV",
-      "lang": "tr",
-      "publishedAt": "2026-12-26T21:28:35+03:00"
-    },
-    {
-      "title": "Trabzon'da bir günde 20 örtü yangını. Bir itfaiyeci yaralandı",
-      "summary": "Trabzon’un 8 ilçesinde bir günde 20 örtü ve ot yangını yaşandı. Ortahisar ilçesinde yangına müdahale ettiği sırada dengesini kaybederek düşen itfaiye eri yaralandı.",
-      "source": "NTV",
-      "lang": "tr",
-      "publishedAt": "2026-12-26T23:23:24+03:00"
-    },
-    {
-      "title": "Cumhurbaşkanı Erdoğan, İzmir'de taksi esnafıyla görüştü",
-      "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, İzmir ziyareti kapsamında Adnan Menderes Havalimanı Taksi Durağı'nda taksi esnafıyla bir araya geldi.",
-      "source": "NTV",
-      "lang": "tr",
-      "publishedAt": "2026-12-26T19:53:56+03:00"
-    },
-    {
-      "title": "Bir kez daha karşı karşıya geldiler",
-      "summary": "Ağabeyi Ercan Deniz ile yaşadığı polemikle gündemden düşmeyen Özcan Deniz, ağabeyinin kendisi hakkındaki iddialarına yanıt verdi. Deniz, \"Yalanlar, iftiralar ve şuursuz konuşmalar yapıyorsun. Artık bu işe yasalar, hâkimler, savcılar karar v",
+      "title": "Pendik'te bir binada patlama",
+      "summary": "Pendik'te 5 katlı binanın giriş katında bulunan iş yerinde patlama meydana geldi. Patlamanın nedeni araştırılırken, olayda 1'i ağır olmak üzere 4 kişi yaralandı. Kısmi göçük meydana gelen binadaki 12 daire tahliye edildi. Patlama anı güvenl",
       "source": "Habertürk",
       "lang": "tr",
-      "link": "https://www.haberturk.com/magazin/foto/ozcan-deniz-ve-ercan-deniz-bir-kez-daha-karsi-karsiya-3938098",
-      "publishedAt": "Sat, 26 Dec 2026 21:05:22 GMT"
+      "link": "https://www.haberturk.com/gundem/son-dakika-pendik-te-bir-binada-patlama-3938103",
+      "publishedAt": "Sun, 27 Dec 2026 01:07:02 GMT"
     },
     {
-      "title": "Dedektörle altın aradı",
-      "summary": "Bartın'da bir pastane yılbaşı için 5 pastanın içine gram altın koyacağını açıkladıktan sonra pastaneye bir kişi el dedektörü ile geldi. O anlar güvenlik kameralarına yansıdı",
+      "title": "İsrail'de hükümet karşıtları sokakta",
+      "summary": "İsrail'de Başbakan Gadi Eisenkot liderliğindeki hükümete karşı Tel Aviv'de düzenlenen gösteride protestocular ile polis arasında çıkan çatışmada 123 kişinin yaralandığı, 29 kişinin gözaltına alındığı bildirildi.",
       "source": "Habertürk",
       "lang": "tr",
-      "link": "https://www.haberturk.com/gundem/bartin-da-bir-kisi-dedektorle-altin-aradi-3938100",
-      "publishedAt": "Sat, 26 Dec 2026 20:56:28 GMT"
+      "link": "https://www.haberturk.com/dunya/israil-de-hukumet-karsitlari-sokakta-3938105",
+      "publishedAt": "Sun, 27 Dec 2026 01:03:33 GMT"
     },
     {
-      "title": "Beşiktaş'tan Politano hamlesi!",
-      "summary": "Ara transfer döneminde kadrosunu güçlendirmek için kolları sıvayan Beşiktaş, İtalyan ekibi Napoli'de forma giyen Matteo Politano'yu kadrosuna katmak istiyor. Siyah Beyazlılar'ın 33 yaşındaki futbolcu için ilk resmi teklifi yaptığı ileri sür",
+      "title": "Polonya, Rusya'ya ait İHA buldu",
+      "summary": "Polonya makamları, ülke hava sahasını ihlal eden ve Rusya'ya ait olduğu değerlendirilen insansız hava aracının (İHA) enkazının ülkenin doğusundaki Hrubieszow kentinin 13 kilometre güneyinde bulunduğunu bildirdi",
       "source": "Habertürk",
       "lang": "tr",
-      "link": "https://www.haberturk.com/spor/foto/besiktas-tan-matteo-politano-hamlesi-3938099",
-      "publishedAt": "Sat, 26 Dec 2026 20:47:51 GMT"
+      "link": "https://www.haberturk.com/dunya/polonya-rusya-ya-ait-iha-buldu-3938106",
+      "publishedAt": "Sun, 27 Dec 2026 00:21:59 GMT"
     },
     {
-      "title": "İsrail, üst düzey yetkiliyi hedef aldı",
-      "summary": "İsrail ordusu, ateşkes ve çerçeve anlaşmasına rağmen Lübnan'ın orta kesimine hava saldırısı düzenleyerek üst düzey bir Hizbullah yetkilisini hedef aldığını iddia etti",
+      "title": "Dağcılar kar yağışında mahsur kaldı",
+      "summary": "Afyonkarahisar'ın Çay ilçesinde mahsur kalan 4 dağcı AFAD ve jandarma ekiplerince kurtarıldı",
       "source": "Habertürk",
       "lang": "tr",
-      "link": "https://www.haberturk.com/dunya/israil-ust-duzey-bir-hizbullah-yetkilisini-hedef-aldi-3938095",
-      "publishedAt": "Sat, 26 Dec 2026 20:29:04 GMT"
+      "link": "https://www.haberturk.com/gundem/afyonkarahisar-da-yogun-kar-nedeniyle-mahsur-kalan-4-dagcidan-2-si-kurtarildi-3938084",
+      "publishedAt": "Sat, 26 Dec 2026 22:58:06 GMT"
     },
     {
-      "title": "Türkan bebek mesajı",
-      "summary": "Cumhurbaşkanı Erdoğan, \"Henüz 18 aylık bir bebekken annesinin kucağında kurşunların hedefi olan Türkan Feyzullah yavrumuz, hem Jivkov rejiminde yaşanan zulmün hem de soydaşlarımızın hak ve özgürlük mücadelesinin simgesi oldu.\" ifadesini kul",
+      "title": "Beşiktaş Fuzul evinde galip geldi!",
+      "summary": "Beşiktaş Fuzul, Basketbol Süper Ligi’nin 13’üncü haftasında sahasında ağırladığı Biotekno Körfez Basket’i 101-87’lik skorla mağlup etti.",
       "source": "Habertürk",
       "lang": "tr",
-      "link": "https://www.haberturk.com/gundem/cumhurbaskani-erdogan-dan-turkan-bebek-mesaji-3938097",
-      "publishedAt": "Sat, 26 Dec 2026 20:26:25 GMT"
+      "link": "https://www.haberturk.com/spor/besiktas-fuzul-101-biotekno-korfez-basket-87-mac-sonucu-3938070",
+      "publishedAt": "Sat, 26 Dec 2026 22:07:39 GMT"
     },
     {
-      "title": "Bebek denize düştü",
-      "summary": "İstanbul'un Fatih ilçesinde bebek arabasıyla denize düşen bir yaşındaki bebek, suya atlayan Kadir Ö. tarafından kurtarıldı. Hastaneye kaldırılan bebeğin hayati tehlikesi sürerken, ailesinin kendisini kurtaran gence ağlayarak sarıldığı anlar",
+      "title": "M.City deplasmanda hata yapmadı!",
+      "summary": "İngiltere Premier Ligi'nin 17. haftasında Manchester City, deplasmanda Newcastle United'ı 2-1 mağlup etti. Erling Haaland ile Jeremy Doku'nun golleriyle ligde üst üste 2. galibiyetini alan Manchester City, puanını 34'e çıkardı ve 2. sıradak",
       "source": "Habertürk",
       "lang": "tr",
-      "link": "https://www.haberturk.com/gundem/fatih-te-bebek-arabasiyla-denize-dusen-bir-yasindaki-bebegi-genc-kurtardi-3938096",
-      "publishedAt": "Sat, 26 Dec 2026 20:23:45 GMT"
+      "link": "https://www.haberturk.com/spor/newcastle-united-manchester-city-mac-sonucu-iste-newcastle-united-manchester-city-maci-ozeti-ve-golleri-ingiltere-premier-ligi-3938104",
+      "publishedAt": "Sat, 26 Dec 2026 22:06:30 GMT"
+    },
+    {
+      "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+      "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+      "source": "BBC World",
+      "lang": "en",
+      "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sun, 27 Dec 2026 00:38:41 GMT"
+    },
+    {
+      "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+      "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
+      "source": "BBC World",
+      "lang": "en",
+      "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sun, 27 Dec 2026 00:40:13 GMT"
     },
     {
       "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
@@ -164,76 +180,68 @@
       "publishedAt": "Sat, 26 Dec 2026 19:03:59 GMT"
     },
     {
-      "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
-      "summary": "Travellers once again have to drag their cases as roads are blocked in the worst showdown between Hezbollah and the government in years.",
+      "title": "Beirut suspends all flights as protests block roads again after Christmas pause",
+      "summary": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.",
       "source": "BBC World",
       "lang": "en",
       "link": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Sat, 26 Dec 2026 18:27:47 GMT"
+      "publishedAt": "Sat, 26 Dec 2026 23:03:13 GMT"
     },
     {
-      "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
-      "summary": "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.",
-      "source": "BBC World",
-      "lang": "en",
-      "link": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Sat, 26 Dec 2026 20:45:16 GMT"
-    },
-    {
-      "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
-      "summary": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.",
-      "source": "BBC World",
-      "lang": "en",
-      "link": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Sat, 26 Dec 2026 16:14:23 GMT"
-    },
-    {
-      "title": "Mexico announces seizure of 1.2 tonnes of cocaine off Pacific coast",
-      "summary": "Mexican government has stepped up drug enforcement operations as Trump administration pushes for militarised approach.",
+      "title": "Israeli strike targeting Hezbollah commander threatens “fragile” truce",
+      "summary": "An Israeli strike targeting Hezbollah commander Bilal Abu Issa threatens to break Lebanon’s fragile truce.",
       "source": "Al Jazeera",
       "lang": "en",
-      "link": "https://www.aljazeera.com/news/2026/12/26/mexico-announces-seizure-of-1-2-tonnes-of-cocaine-off-pacific-coast?traffic_source=rss",
-      "publishedAt": "Sat, 26 Dec 2026 20:47:28 +0000"
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israeli-strike-targeting-hezbollah-commander-threatens-fragile-truce-2?traffic_source=rss",
+      "publishedAt": "Sun, 27 Dec 2026 03:21:40 +0000"
     },
     {
-      "title": "Iraq on high alert after Kataib Hezbollah threatens US embassy",
-      "summary": "Iraq on high alert after Kataib Hezbollah threatens US embassy",
+      "title": "Israel says Hezbollah’s chief of staff targeted in strike near Beirut",
+      "summary": "The attack on Bilal Abu Issa was 'to remove an immediate threat', Israeli military says.",
       "source": "Al Jazeera",
       "lang": "en",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iraq-on-high-alert-after-kataib-hezbollah-threatens-us-embassy?traffic_source=rss",
-      "publishedAt": "Sat, 26 Dec 2026 20:22:46 +0000"
+      "link": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut?traffic_source=rss",
+      "publishedAt": "Sun, 27 Dec 2026 03:11:59 +0000"
     },
     {
-      "title": "Paraguay announces evacuation of town before anticipated El Nino flooding",
-      "summary": "Voluntary evacuation comes as powerful El Nino continues to fuel extreme weather and flooding across Latin America.",
+      "title": "Could Sudan’s eastern front trigger a wider regional conflict?",
+      "summary": "Border clashes raise fears that Sudan’s war could draw Ethiopia and other regional powers into a wider confrontation.",
       "source": "Al Jazeera",
       "lang": "en",
-      "link": "https://www.aljazeera.com/news/2026/12/26/paraguay-announces-evacuation-of-town-before-anticipated-el-nino-flooding?traffic_source=rss",
-      "publishedAt": "Sat, 26 Dec 2026 19:31:34 +0000"
+      "link": "https://www.aljazeera.com/news/2026/12/27/could-sudans-eastern-front-trigger-a-wider-regional-conflict?traffic_source=rss",
+      "publishedAt": "Sun, 27 Dec 2026 02:30:37 +0000"
     },
     {
-      "title": "Can the US block China’s access to AI chips?",
-      "summary": "Trump says he will sign a bill tightening export controls.",
+      "title": "Beirut airport to suspend flights as Hezbollah stages longest sit-in yet",
+      "summary": "Lebanon’s national carrier cancels 36 flights as Hezbollah supporters block access to Beirut airport.",
       "source": "Al Jazeera",
       "lang": "en",
-      "link": "https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips?traffic_source=rss",
-      "publishedAt": "Sat, 26 Dec 2026 19:04:00 +0000"
+      "link": "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet?traffic_source=rss",
+      "publishedAt": "Sun, 27 Dec 2026 01:53:44 +0000"
     },
     {
-      "title": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant",
-      "summary": "Zelenskyy warns that Moscow is stockpiling missiles for a new 'massive' strike before the end of the year.",
+      "title": "Clashes erupt at anti-government protests in Israel",
+      "summary": "Thousands joined anti-government protests in Tel Aviv on Saturday.",
       "source": "Al Jazeera",
       "lang": "en",
-      "link": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant?traffic_source=rss",
-      "publishedAt": "Sat, 26 Dec 2026 18:44:12 +0000"
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/clashes-erupt-at-anti-government-protests-in-israel?traffic_source=rss",
+      "publishedAt": "Sun, 27 Dec 2026 01:37:04 +0000"
     },
     {
-      "title": "Missile debris kills two women in Riyadh as Yemen fighting intensifies",
-      "summary": "First conflict-related deaths in Riyadh since October come as renewed fighting deepens Yemen’s humanitarian crisis.",
+      "title": "Arab bus driver attacked by group of yeshiva Jews",
+      "summary": "An Arab bus driver was injured after being attacked in an illegal Israeli settlement on Saturday.",
       "source": "Al Jazeera",
       "lang": "en",
-      "link": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss",
-      "publishedAt": "Sat, 26 Dec 2026 17:54:47 +0000"
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/arab-bus-driver-attacked-by-group-of-yeshiva-jews?traffic_source=rss",
+      "publishedAt": "Sun, 27 Dec 2026 00:12:17 +0000"
+    },
+    {
+      "title": "Nor'easter could disrupt travel as millions head home after Christmas",
+      "summary": "The storm is set to arrive nearly three days after storms brought heavy rain and blizzard-like conditions to parts of the country.",
+      "source": "NPR",
+      "lang": "en",
+      "link": "https://www.npr.org/2026/12/26/nx-s1-6092745/post-christmas-noreaster-winter-storm",
+      "publishedAt": "Sat, 26 Dec 2026 18:30:51 -0500"
     },
     {
       "title": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
@@ -274,23 +282,36 @@
       "lang": "en",
       "link": "https://www.npr.org/2026/12/26/nx-s1-6090358/ahead-of-2028-vance-navigates-the-vp-trap",
       "publishedAt": "Sat, 26 Dec 2026 05:00:00 -0500"
-    },
-    {
-      "title": "How one family went from auto shop owners to environmental campaigners",
-      "summary": "Owners of a local car shop in Southeastern Virginia have become fierce advocates for rainwater harvesting — even helping to change state law.",
-      "source": "NPR",
-      "lang": "en",
-      "link": "https://www.npr.org/2026/12/26/nx-s1-5860973/virginia-rainwater-capture-climate",
-      "publishedAt": "Sat, 26 Dec 2026 05:00:00 -0500"
     }
   ],
   "sports": [
     {
       "league": "Premier League",
+      "home": "Manchester United",
+      "away": "Nottingham Forest",
+      "status": "upcoming",
+      "date": "2026-12-27"
+    },
+    {
+      "league": "Premier League",
+      "home": "Crystal Palace",
+      "away": "Arsenal",
+      "status": "upcoming",
+      "date": "2026-12-27"
+    },
+    {
+      "league": "Premier League",
+      "home": "Coventry City",
+      "away": "Chelsea",
+      "status": "upcoming",
+      "date": "2026-12-27"
+    },
+    {
+      "league": "Premier League",
       "home": "Newcastle United",
       "away": "Manchester City",
-      "homeScore": 0,
-      "awayScore": 1,
+      "homeScore": 1,
+      "awayScore": 2,
       "status": "FT",
       "date": "2026-12-26"
     },
@@ -323,10 +344,10 @@
     },
     {
       "place": "London",
-      "tempC": 7,
-      "description": "overcast",
-      "high": 13,
-      "low": 7
+      "tempC": 6,
+      "description": "clear sky",
+      "high": 11,
+      "low": 6
     }
   ],
   "facts": [
